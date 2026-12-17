@@ -1,0 +1,218 @@
+/* Dedicated Education Services landing page */
+.education-page{background:#f7f9fc;color:#172447;overflow:hidden}
+.edu-hero{min-height:640px;position:relative;isolation:isolate;display:flex;align-items:center;padding:68px max(24px,calc((100% - 1180px)/2));background:#07183d;color:#fff;overflow:hidden}
+.edu-hero-image{position:absolute;inset:0;z-index:-3;background-image:url("assets/service-education.jpg");background-size:cover;background-position:center 42%;transform:scale(1.02)}
+.edu-hero-shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(5,20,51,.96) 0%,rgba(5,25,62,.88) 48%,rgba(5,25,62,.32) 100%),linear-gradient(0deg,rgba(4,18,43,.3),transparent 50%)}
+.edu-hero-content{max-width:700px;position:relative;z-index:1}.edu-breadcrumb{display:inline-flex;color:#ffe0c4;font-size:12px;font-weight:700;margin-bottom:35px}.edu-eyebrow,.edu-kicker{font:800 10px Manrope,sans-serif;letter-spacing:.19em;color:#e67e2e;margin:0 0 16px}.edu-eyebrow{color:#ffc18d;display:flex;align-items:center;gap:10px}.edu-eyebrow span{width:28px;height:2px;background:#f5822b;display:inline-block}.edu-hero h1{font:800 clamp(42px,6vw,70px)/1.06 Manrope,sans-serif;letter-spacing:-.045em;margin:0 0 20px;color:#fff}.edu-hero h1 em,.edu-intro h2 em,.edu-section-heading h2 em,.edu-process h2 em,.edu-note-inner h2 em,.edu-cta-inner h2 em{font-style:normal;color:#ff9b50}.edu-lead{font:600 17px/1.6 Manrope,sans-serif;color:#fff;max-width:600px;margin:0 0 10px}.edu-copy{font-size:13px;line-height:1.9;color:#d6e0f0;max-width:600px;margin:0}.edu-hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}.edu-btn{display:inline-flex;align-items:center;justify-content:center;gap:15px;border-radius:999px;padding:14px 20px;font:700 12px Manrope,sans-serif;transition:transform .2s,box-shadow .2s}.edu-btn:hover{transform:translateY(-2px)}.edu-btn-orange{background:linear-gradient(120deg,#fa9a43,#ed7624);color:#fff;box-shadow:0 9px 25px #e77e263b}.edu-btn-outline{border:1px solid #ffffff80;color:#fff;background:#ffffff0c}.edu-hero-meta{display:flex;flex-wrap:wrap;gap:23px;margin-top:39px;color:#d8e3f3;font-size:10px}.edu-hero-meta b{color:#ff9b50;margin-right:7px}.edu-hero-badge{position:absolute;right:max(24px,calc((100% - 1180px)/2));bottom:35px;width:142px;padding:12px;background:#fff;border-radius:15px;box-shadow:0 18px 50px #0003;text-align:center;color:#15274c;font:700 9px Manrope}.edu-hero-badge img{width:100%;height:78px;object-fit:contain;display:block}.edu-hero-badge span{display:block;padding:5px 0 2px}
+.section-wrap{max-width:1160px;margin:0 auto;padding-left:24px;padding-right:24px}.edu-intro{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center;padding-top:88px;padding-bottom:85px}.edu-intro h2,.edu-section-heading h2,.edu-process h2,.edu-note-inner h2,.edu-cta-inner h2{font:800 clamp(30px,4vw,44px)/1.14 Manrope,sans-serif;letter-spacing:-.035em;color:#11264c;margin:0}.edu-intro-copy{border-left:3px solid #f5822b;padding-left:25px}.edu-intro-copy p{font-size:13px;line-height:1.95;color:#68758e;margin:0 0 13px}.edu-offerings{padding:80px 0 92px;background:linear-gradient(180deg,#edf3fb,#f8faff)}.edu-section-heading{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:35px}.edu-section-heading>p{max-width:410px;color:#6b7890;font-size:12px;line-height:1.9;margin:0 0 5px}.edu-service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.edu-service-card{position:relative;background:#fff;border:1px solid #e2e9f3;border-radius:15px;padding:25px 23px 22px;min-height:240px;box-shadow:0 9px 26px #0b2c6010;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s}.edu-service-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px #0b2c6018}.edu-card-number{position:absolute;right:19px;top:17px;color:#dce5f0;font:800 23px Manrope}.edu-card-icon{width:42px;height:42px;border-radius:12px;background:#fff1e5;color:#d96f22;display:grid;place-items:center;font-size:21px;margin-bottom:18px}.edu-service-card h3{font:800 16px/1.35 Manrope;color:#142a52;margin:0 28px 10px 0}.edu-service-card p{font-size:11px;line-height:1.85;color:#6c7890;margin:0 0 18px}.edu-service-card>a{margin-top:auto;padding-top:13px;border-top:1px solid #edf0f5;color:#d96f22;font:700 10px Manrope}.edu-service-card>a b{margin-left:5px}.edu-feature-card{background:linear-gradient(145deg,#0a2455,#0d3977);border-color:#0a2455}.edu-feature-card .edu-card-number{color:#ffffff38}.edu-feature-card .edu-card-icon{background:#ffffff18;color:#ffb475}.edu-feature-card h3{color:#fff}.edu-feature-card p{color:#d5e1f1}.edu-feature-card>a{border-color:#ffffff2b;color:#ffb475}
+.edu-process{padding-top:90px;padding-bottom:95px;display:grid;grid-template-columns:.8fr 1.4fr;gap:60px;align-items:start}.edu-process-heading>p:last-child{font-size:12px;line-height:1.9;color:#6c7890;max-width:330px}.edu-process-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.edu-process-steps article{border-top:2px solid #f5822b;padding-top:17px}.edu-process-steps article>b{font:800 24px Manrope;color:#e77d2c}.edu-process-steps h3{font:800 14px Manrope;color:#142a52;margin:14px 0 8px}.edu-process-steps p{font-size:11px;line-height:1.8;color:#6c7890;margin:0}.edu-note-band{background:#fff3e9;border-top:1px solid #f9dfca;border-bottom:1px solid #f9dfca}.edu-note-inner{padding-top:55px;padding-bottom:55px;display:grid;grid-template-columns:.8fr 1.2fr;gap:65px;align-items:center}.edu-note-inner h2{font-size:32px}.edu-note-inner>div:last-child p{font-size:11px;line-height:1.9;color:#6e5b4e;margin:0 0 15px}.edu-note-link{color:#d96f22;font:800 11px Manrope}.edu-final-cta{background:linear-gradient(115deg,#061a40,#0b3470);color:#fff}.edu-cta-inner{padding-top:65px;padding-bottom:65px;display:flex;align-items:center;justify-content:space-between;gap:35px}.edu-cta-inner h2{color:#fff}.edu-cta-inner>div:first-child>p:last-child{font-size:12px;line-height:1.85;color:#d5e1f1;max-width:500px;margin:13px 0 0}.edu-cta-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-width:250px}.edu-btn-light{background:#fff;color:#15305e}.edu-phone{font:700 11px Manrope;color:#ffbd8a;padding:3px 8px}
+@media(max-width:850px){.edu-hero{min-height:600px;padding-top:55px;padding-bottom:65px}.edu-hero-badge{width:110px;right:22px;bottom:22px}.edu-hero-badge img{height:60px}.edu-intro{gap:35px}.edu-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.edu-process{grid-template-columns:1fr;gap:28px}.edu-note-inner{gap:30px}}
+@media(max-width:600px){.edu-hero{min-height:650px;padding:34px 20px 100px;align-items:flex-start}.edu-hero-shade{background:linear-gradient(90deg,rgba(5,20,51,.96),rgba(5,25,62,.75)),linear-gradient(0deg,rgba(4,18,43,.5),transparent)}.edu-hero h1{font-size:42px}.edu-lead{font-size:15px}.edu-copy{font-size:12px}.edu-breadcrumb{margin-bottom:28px}.edu-hero-meta{gap:10px 17px;margin-top:27px}.edu-hero-badge{width:88px;padding:7px;bottom:12px;right:15px}.edu-hero-badge img{height:45px}.edu-hero-badge span{font-size:7px}.edu-intro{grid-template-columns:1fr;gap:20px;padding-top:55px;padding-bottom:55px}.edu-intro h2,.edu-section-heading h2,.edu-process h2{font-size:32px}.edu-intro-copy{padding-left:17px}.edu-offerings{padding:58px 0 65px}.edu-section-heading{display:block}.edu-section-heading>p{margin-top:15px}.edu-service-grid{grid-template-columns:1fr;gap:13px}.edu-service-card{min-height:0;padding:22px}.edu-process{padding-top:58px;padding-bottom:60px}.edu-process-steps{grid-template-columns:1fr;gap:22px}.edu-process-steps article{display:grid;grid-template-columns:42px 1fr;column-gap:12px}.edu-process-steps article>b{grid-row:span 2}.edu-process-steps h3{margin:2px 0 6px}.edu-note-inner{grid-template-columns:1fr;padding-top:42px;padding-bottom:42px;gap:18px}.edu-note-inner h2{font-size:30px}.edu-cta-inner{padding-top:48px;padding-bottom:50px;display:block}.edu-cta-inner h2{font-size:33px}.edu-cta-actions{margin-top:25px}.edu-btn{width:100%;text-align:center}}
+@media(prefers-reduced-motion:reduce){.edu-service-card,.edu-btn{transition:none}}
+
+
+/* Version 49 — study-abroad feature, approved destinations and education project */
+.edu-study-feature{position:relative;overflow:hidden;padding:78px 0 82px;background:radial-gradient(circle at 12% 20%,#193f7b 0,transparent 32%),linear-gradient(120deg,#07183d 0%,#0b2d63 58%,#123f7a 100%);color:#fff}
+.edu-study-feature:before,.edu-study-feature:after{content:"";position:absolute;border:1px solid #ffffff14;border-radius:50%;pointer-events:none}
+.edu-study-feature:before{width:420px;height:420px;right:-130px;top:-190px}
+.edu-study-feature:after{width:300px;height:300px;left:-180px;bottom:-190px}
+.edu-study-layout{position:relative;z-index:1;display:grid;grid-template-columns:1fr .78fr;gap:58px;align-items:center}
+.edu-study-copy{max-width:590px}
+.edu-study-tag{display:inline-flex;margin:0 0 17px;padding:7px 12px;border:1px solid #ffffff3a;border-radius:30px;color:#ffd0a7;font:800 9px Manrope;letter-spacing:.16em}
+.edu-study-copy h2{font:800 clamp(32px,4.4vw,50px)/1.12 Manrope;color:#fff;letter-spacing:-.04em;margin:0 0 17px}
+.edu-study-copy h2 em{font-style:normal;color:#ff9b50}
+.edu-study-copy>p:not(.edu-kicker):not(.edu-study-disclaimer){font-size:13px;line-height:1.9;color:#d8e4f5;max-width:560px}
+.edu-study-copy ul{list-style:none;padding:0;margin:22px 0;display:grid;grid-template-columns:1fr 1fr;gap:12px 18px}
+.edu-study-copy li{position:relative;padding-left:23px;color:#fff;font:600 11px/1.6 Manrope}
+.edu-study-copy li:before{content:"✓";position:absolute;left:0;top:0;color:#ff9b50;font-weight:900}
+.edu-study-disclaimer{border-left:2px solid #f5822b;padding:9px 0 9px 14px;color:#bdcce2;font-size:10px;line-height:1.8;max-width:530px}
+.edu-study-art{position:relative;max-width:430px;justify-self:end;padding:11px;background:#ffffff12;border:1px solid #ffffff35;border-radius:22px;box-shadow:0 28px 70px #0005;transform:rotate(1.2deg);transition:transform .35s,box-shadow .35s}
+.edu-study-art:hover{transform:rotate(0) translateY(-7px);box-shadow:0 34px 80px #0007}
+.edu-study-art img{display:block;width:100%;max-height:590px;object-fit:cover;border-radius:14px}
+.edu-art-caption{display:block;padding:12px 8px 3px;text-align:center;color:#fff;font:700 10px Manrope;letter-spacing:.04em}
+.edu-service-card{animation:eduCardRise .65s both}
+.edu-service-card:nth-child(2){animation-delay:.04s}.edu-service-card:nth-child(3){animation-delay:.08s}.edu-service-card:nth-child(4){animation-delay:.12s}.edu-service-card:nth-child(5){animation-delay:.16s}.edu-service-card:nth-child(6){animation-delay:.20s}.edu-service-card:nth-child(7){animation-delay:.24s}.edu-service-card:nth-child(8){animation-delay:.28s}.edu-service-card:nth-child(9){animation-delay:.32s}.edu-service-card:nth-child(10){animation-delay:.36s}
+@keyframes eduCardRise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.edu-service-card>a{display:inline-flex;align-items:center;gap:8px;width:max-content;max-width:100%;border:0;border-radius:30px;padding:10px 14px;margin-top:auto;background:#fff0e4;color:#c96720;font:800 10px Manrope;transition:transform .2s,background .2s}
+.edu-service-card>a:hover{transform:translateX(4px);background:#ffe2ca}
+.edu-service-card:not(:has(.edu-approved-link))>p:last-child{margin-bottom:0}
+.edu-feature-card>a{background:#ffffff1a;color:#ffc18d}
+.edu-feature-card>a:hover{background:#ffffff2b}
+.edu-project-feature{padding:65px 0;background:linear-gradient(110deg,#fff 0%,#f3f7fd 100%);border-top:1px solid #e8eef7;border-bottom:1px solid #e8eef7}
+.edu-project-layout{display:flex;align-items:center;gap:30px;max-width:920px}
+.edu-project-symbol{flex:0 0 116px;height:116px;border-radius:25px;background:linear-gradient(145deg,#09275b,#1452a1);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;box-shadow:0 15px 32px #0a2d641f;transform:rotate(-4deg)}
+.edu-project-symbol span{font:800 19px Manrope;letter-spacing:.04em}.edu-project-symbol b{font-size:30px;color:#ff9b50;line-height:1}
+.edu-project-copy h2{font:800 29px Manrope;color:#142a52;margin:0 0 8px}
+.edu-project-copy>p:not(.edu-kicker){font-size:12px;line-height:1.85;color:#6c7890;max-width:650px;margin:0 0 16px}
+.edu-project-link{display:inline-flex;align-items:center;gap:12px;padding:12px 18px;border-radius:30px;background:#f5822b;color:#fff;font:800 11px Manrope;box-shadow:0 8px 20px #e77e2630;transition:transform .2s}
+.edu-project-link:hover{transform:translateY(-3px)}
+.edu-approved-link{background:#eaf2ff!important;color:#1552a0!important}
+.edu-approved-link:hover{background:#dceaff!important}
+@media(max-width:850px){.edu-study-layout{grid-template-columns:1fr .75fr;gap:28px}.edu-study-copy ul{grid-template-columns:1fr}.edu-study-art img{max-height:490px}}
+@media(max-width:600px){.edu-study-feature{padding:58px 0 62px}.edu-study-layout{grid-template-columns:1fr;gap:28px}.edu-study-copy h2{font-size:35px}.edu-study-copy ul{grid-template-columns:1fr 1fr;gap:10px}.edu-study-art{justify-self:center;width:min(100%,390px);transform:none}.edu-study-art img{max-height:none}.edu-project-feature{padding:48px 0}.edu-project-layout{align-items:flex-start;gap:18px}.edu-project-symbol{flex-basis:76px;height:76px;border-radius:17px}.edu-project-symbol span{font-size:14px}.edu-project-symbol b{font-size:21px}.edu-project-copy h2{font-size:23px}.edu-project-link{font-size:10px;padding:11px 14px}}
+@media(prefers-reduced-motion:reduce){.edu-service-card{animation:none}.edu-study-art,.edu-service-card>a,.edu-project-link{transition:none}}
+
+
+/* Version 50 — illustrated education heading and BECE project showcase */
+.edu-heading-designed{align-items:center;gap:38px;margin-bottom:40px}
+.edu-heading-title{min-width:300px}
+.edu-heading-title h2{font-size:clamp(34px,4.3vw,48px)}
+.edu-heading-rule{display:block;width:74px;height:4px;border-radius:5px;background:linear-gradient(90deg,#f5822b,#ffc17c);margin:18px 0 11px}
+.edu-heading-title small{font:700 10px Manrope;color:#71809a;letter-spacing:.07em}
+.edu-april-poster{position:relative;margin:0;width:min(100%,365px);height:210px;justify-self:end;overflow:hidden;border-radius:20px;background:#0b2c61;box-shadow:0 18px 42px #0b2c6024;transform:rotate(1deg)}
+.edu-april-poster:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(0deg,#06152bd9,transparent)}
+.edu-april-poster img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 42%;transition:transform .5s}
+.edu-april-poster:hover img{transform:scale(1.06)}
+.edu-april-poster figcaption{position:absolute;z-index:1;bottom:13px;left:17px;color:#fff;font:800 11px Manrope;letter-spacing:.04em}
+.edu-bece-project{padding:75px 0;background:linear-gradient(135deg,#07183d 0%,#0b2e65 65%,#10407a 100%);color:#fff;position:relative;overflow:hidden}
+.edu-bece-project:before{content:"";position:absolute;width:440px;height:440px;border:1px solid #ffffff12;border-radius:50%;right:-180px;top:-220px}
+.edu-bece-layout{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.edu-bece-photo{position:relative;min-height:320px;border-radius:22px;overflow:hidden;box-shadow:0 25px 60px #0005;border:1px solid #ffffff30}
+.edu-bece-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.edu-bece-photo:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(0deg,#06152be8,transparent)}
+.edu-photo-label{position:absolute;z-index:1;bottom:19px;left:20px;color:#fff;font:800 9px Manrope;letter-spacing:.14em}
+.edu-bece-content{position:relative;padding:12px 0}
+.edu-waec-emblem{width:104px;height:104px;padding:5px;border-radius:50%;background:#fff;box-shadow:0 12px 32px #0003;margin-bottom:22px}
+.edu-waec-emblem img{width:100%;height:100%;display:block;object-fit:contain}
+.edu-bece-content .edu-kicker{color:#ffb77e}
+.edu-bece-content h2{font:800 clamp(30px,3.8vw,42px)/1.12 Manrope;color:#fff;margin:0 0 15px;letter-spacing:-.035em}
+.edu-bece-content>p:not(.edu-kicker){font-size:12px;line-height:1.9;color:#d8e4f5;max-width:470px;margin:0 0 22px}
+.edu-bece-content .edu-project-link{background:#f5822b;color:#fff}
+.edu-bece-caption{display:block;margin-top:17px;color:#aebfda;font:600 9px Manrope;letter-spacing:.04em}
+@media(max-width:850px){.edu-heading-designed{gap:24px}.edu-april-poster{height:180px}.edu-bece-layout{gap:30px}}
+@media(max-width:600px){.edu-heading-designed{display:grid;grid-template-columns:1fr;gap:24px}.edu-heading-title{min-width:0}.edu-april-poster{justify-self:stretch;width:100%;height:220px;transform:none}.edu-bece-project{padding:55px 0}.edu-bece-layout{grid-template-columns:1fr;gap:30px}.edu-bece-photo{min-height:230px}.edu-waec-emblem{width:82px;height:82px;margin-bottom:17px}.edu-bece-content h2{font-size:32px}}
+
+
+/* Version 51 — replace the plain services-heading strip with a designed banner */
+.edu-offerings{background:linear-gradient(180deg,#edf3fb 0%,#f7faff 100%)}
+.edu-heading-designed{
+ position:relative;isolation:isolate;overflow:hidden;
+ display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,365px);
+ align-items:center;gap:42px;
+ margin:0 0 34px;padding:34px 38px;
+ border:1px solid #31558a;border-radius:24px;
+ background:
+  radial-gradient(circle at 10% 110%,#f5822b35 0,transparent 30%),
+  radial-gradient(circle at 72% -30%,#4d86cb50 0,transparent 40%),
+  linear-gradient(115deg,#07183d 0%,#0b2d63 58%,#123f78 100%);
+ box-shadow:0 22px 48px #09295a25;
+}
+.edu-heading-designed:before,.edu-heading-designed:after{content:"";position:absolute;z-index:-1;pointer-events:none;border:1px solid #ffffff16;border-radius:50%}
+.edu-heading-designed:before{width:380px;height:380px;right:260px;top:-250px}
+.edu-heading-designed:after{width:220px;height:220px;left:-130px;bottom:-160px}
+.edu-heading-title{position:relative;z-index:1}
+.edu-heading-title .edu-kicker{color:#ffad70}
+.edu-heading-title h2{color:#fff;font-size:clamp(38px,4.5vw,52px);line-height:1.08}
+.edu-heading-title h2 em{color:#ff9b50}
+.edu-heading-rule{background:linear-gradient(90deg,#f5822b,#ffd09e);width:88px;height:4px;margin:20px 0 14px}
+.edu-heading-title small{display:block;color:#d1def0;font-size:11px;letter-spacing:.08em;line-height:1.7}
+.edu-april-poster{width:100%;height:218px;max-width:365px;justify-self:end;margin:0;border:5px solid #ffffff20;border-radius:17px;box-shadow:0 20px 45px #0005;transform:rotate(0);background:#081b40}
+.edu-april-poster img{object-position:center 43%;filter:saturate(1.04)}
+.edu-april-poster figcaption{left:0;right:0;bottom:0;padding:24px 14px 11px;background:linear-gradient(0deg,#06152bf0,transparent);font-size:10px}
+@media(max-width:850px){
+ .edu-heading-designed{grid-template-columns:minmax(0,1fr) minmax(230px,310px);gap:24px;padding:28px}
+ .edu-april-poster{height:190px}
+}
+@media(max-width:600px){
+ .edu-heading-designed{grid-template-columns:1fr;gap:23px;padding:25px 22px;border-radius:19px;margin-bottom:25px}
+ .edu-heading-title h2{font-size:37px}
+ .edu-april-poster{justify-self:stretch;max-width:none;height:230px}
+}
+
+
+/* Version 52 — flyer-inspired service gallery with selectable service cards */
+.edu-offerings{
+ position:relative;isolation:isolate;overflow:hidden;
+ background-image:
+  linear-gradient(112deg,rgba(5,20,49,.91) 0%,rgba(8,35,77,.88) 52%,rgba(8,24,55,.92) 100%),
+  url("assets/april-travel-poster.jpg");
+ background-size:cover;
+ background-position:center 38%;
+ background-attachment:scroll;
+}
+.edu-offerings:before,.edu-offerings:after{content:"";position:absolute;z-index:-1;pointer-events:none;border-radius:50%;border:1px solid #ffffff20}
+.edu-offerings:before{width:520px;height:520px;right:-240px;top:18%;box-shadow:0 0 0 36px #ffffff08,0 0 0 72px #ffffff05}
+.edu-offerings:after{width:360px;height:360px;left:-210px;bottom:2%;box-shadow:0 0 0 30px #ffffff08}
+.edu-offerings .edu-section-heading{color:#fff}
+.edu-offerings .edu-heading-designed{background:linear-gradient(115deg,#07183deF,#0b2d63eF 65%,#123f78eF);border-color:#ffffff26;box-shadow:0 22px 55px #0004}
+.edu-offerings .edu-service-grid{position:relative;z-index:1}
+.edu-offerings .edu-service-card{
+ cursor:pointer;outline:none;
+ background:rgba(255,255,255,.94);
+ border:1px solid rgba(255,255,255,.65);
+ box-shadow:0 12px 30px #0002;
+ backdrop-filter:blur(8px);
+ transition:background .25s,color .25s,border-color .25s,transform .25s,box-shadow .25s;
+}
+.edu-offerings .edu-service-card:hover{transform:translateY(-5px);box-shadow:0 18px 38px #0004;border-color:#ffad70}
+.edu-offerings .edu-service-card:focus-visible{outline:3px solid #ffad70;outline-offset:4px}
+.edu-offerings .edu-service-card.is-selected{
+ color:#fff;
+ background:linear-gradient(145deg,#09275b 0%,#124b91 100%);
+ border-color:#ff9b50;
+ box-shadow:0 18px 42px #0005,0 0 0 2px #ff9b5040;
+ transform:translateY(-3px);
+}
+.edu-offerings .edu-service-card.is-selected h3,
+.edu-offerings .edu-service-card.is-selected p{color:#fff}
+.edu-offerings .edu-service-card.is-selected .edu-card-number{color:#ffd09e}
+.edu-offerings .edu-service-card.is-selected .edu-card-icon{background:#ffffff1c;color:#ffb477}
+.edu-offerings .edu-service-card.is-selected .edu-approved-link{background:#fff;color:#124b91}
+.edu-offerings .edu-service-card:not(.is-selected) h3{color:#142e5d}
+.edu-offerings .edu-service-card:not(.is-selected) p{color:#62718d}
+.edu-offerings .edu-service-card:not(.is-selected) .edu-card-number{color:#b8c7dc}
+@media(prefers-reduced-motion:reduce){.edu-offerings .edu-service-card{transition:none}}
+
+
+/* Version 108 — supplied education-service photographs */
+.edu-service-card{overflow:hidden}
+.edu-service-image{height:164px;margin:-25px -23px 18px;overflow:hidden;border-radius:15px 15px 0 0;background:#eaf0f8;flex:0 0 auto}
+.edu-service-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.edu-feature-card .edu-service-image{margin-top:-25px}
+@media(max-width:700px){
+  .edu-service-image{height:190px}
+}
+
+
+/* Version 109 — full-card service photography and expandable service details */
+.edu-service-card{
+  position:relative;isolation:isolate;overflow:hidden;min-height:370px;
+  padding:0;border:1px solid #dce5f0;border-radius:18px;
+  background:#10264a;display:flex;flex-direction:column;justify-content:flex-end;
+  cursor:pointer;color:#fff;box-shadow:0 12px 30px #0b2c6018;
+}
+.edu-service-card::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg,rgba(4,17,38,.02) 5%,rgba(4,17,38,.12) 42%,rgba(4,17,38,.94) 100%);
+  transition:background .25s ease;
+}
+.edu-service-card:hover::before,.edu-service-card.is-selected::before{
+  background:linear-gradient(180deg,rgba(4,17,38,.02) 0%,rgba(4,17,38,.2) 38%,rgba(4,17,38,.97) 100%);
+}
+.edu-service-image{position:absolute;inset:0;z-index:-2;height:100%;margin:0!important;border-radius:inherit;background:#dfe8f2}
+.edu-service-image img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .55s ease}
+.edu-service-card:hover .edu-service-image img{transform:scale(1.045)}
+.edu-card-number{top:16px;right:17px;color:#fff!important;text-shadow:0 2px 8px #0008;font-size:25px}
+.edu-card-icon{margin:0 20px 12px;background:#fff;color:#d96f22;box-shadow:0 3px 14px #0002}
+.edu-service-card h3{margin:0 20px 9px;color:#fff!important;font-size:17px;line-height:1.35;text-shadow:0 2px 8px #0005}
+.edu-service-card p{margin:0 20px 22px;color:#f2f5fb!important;font-size:12px;line-height:1.7;text-shadow:0 1px 5px #0005}
+.edu-service-card>a{position:relative;z-index:2;margin:0 20px 18px;padding-top:10px;border-top:1px solid #ffffff55;color:#ffe0a4!important}
+.edu-feature-card{background:#10264a;border-color:#f5822b}
+.edu-service-card.is-selected{outline:3px solid #f5822b;outline-offset:3px;transform:translateY(-3px)}
+.edu-service-detail{margin:38px 0 12px;padding:clamp(24px,4vw,46px);border-radius:22px;background:linear-gradient(135deg,#0b2148,#123c72);color:#fff;box-shadow:0 18px 45px #0b2c6026;scroll-margin-top:110px}
+.edu-service-detail[hidden]{display:none}
+.edu-detail-heading{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.edu-service-detail .edu-kicker{color:#ffc36f}
+.edu-detail-number{font:800 34px Manrope;color:#ffffff55}
+.edu-service-detail h3{font:800 clamp(23px,3vw,34px)/1.2 Manrope;margin:5px 0 14px;color:#fff}
+.edu-detail-intro{max-width:850px;color:#e1eaf6;font-size:14px;line-height:1.85;margin:0 0 28px}
+.edu-detail-columns{display:grid;grid-template-columns:1.3fr 1fr;gap:32px}
+.edu-detail-columns h4{font:800 15px Manrope;color:#ffc36f;margin:0 0 13px}
+.edu-detail-columns ul{margin:0;padding-left:20px;color:#e8eff9;font-size:13px;line-height:2}
+.edu-detail-side{padding:22px;border:1px solid #ffffff30;border-radius:15px;background:#ffffff0c}
+.edu-detail-side p{font-size:13px;line-height:1.8;color:#e1eaf6;margin:0 0 20px}
+.edu-detail-side .edu-btn{display:inline-flex}
+@media(max-width:700px){
+ .edu-service-card{min-height:340px}
+ .edu-detail-columns{grid-template-columns:1fr;gap:22px}
+}

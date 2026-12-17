@@ -1,0 +1,91 @@
+MR CHAEL I.T DEPARTMENT — COMPLETE SEO PREPARATION
+==================================================
+
+This package has been prepared for Google Search indexing and GitHub Pages deployment.
+
+DOMAIN ASSUMPTION
+-----------------
+Canonical domain configured in this package:
+https://www.mrchaelitdepartment.com
+
+Before going live, make sure your DNS and GitHub Pages custom domain are configured to use this exact www hostname. If you choose the non-www hostname instead, update all canonical URLs, sitemap URLs, robots.txt and structured data consistently.
+
+WHAT WAS ADDED / UPDATED
+------------------------
+1. Unique SEO title for each of the 13 primary HTML pages.
+2. Unique meta description for each primary page.
+3. Canonical URL on each primary page.
+4. Robots meta directive allowing indexing and following links.
+5. Open Graph metadata for social sharing.
+6. Twitter card metadata.
+7. JSON-LD structured data describing the organization, website and individual web pages.
+8. Service structured data on the seven service category pages.
+9. sitemap.xml listing the 13 primary public pages.
+10. robots.txt allowing normal crawling and pointing to the sitemap.
+11. 404.html error page for GitHub Pages.
+12. Corrected the Network Engineering page title and added missing metadata for Cybersecurity and Graphic Design pages.
+13. Canonicalized the nested legacy About page to the main /about.html page so it is not treated as a separate preferred URL.
+
+PRIMARY PAGES INCLUDED IN SITEMAP
+---------------------------------
+/
+ /about.html
+ /ceo.html
+ /contact.html
+ /services.html
+ /digital-it-services.html
+ /network-engineering-services.html
+ /education-services.html
+ /administrative-business-support.html
+ /graphic-design-services.html
+ /visa-legal-documentation.html
+ /cybersecurity-services.html
+ /projects.html
+
+IMPORTANT: GitHub Pages does not provide server-side redirects or dynamic rendering. This package does not change the existing site design, wording, images, videos or JavaScript functionality, except the HTML page titles and SEO metadata inserted in the head.
+
+DEPLOYMENT
+----------
+1. Extract this ZIP.
+2. Upload the CONTENTS of this folder to the ROOT of your GitHub repository (not the outer folder).
+3. Keep the existing assets/ directory structure intact.
+4. Ensure index.html is at the repository root.
+5. Enable GitHub Pages: Settings > Pages > Deploy from a branch > main > /(root).
+6. Configure your custom domain in GitHub Pages using www.mrchaelitdepartment.com.
+7. Follow GitHub's DNS instructions at your domain registrar. Do not delete existing email MX, SPF or DKIM records.
+8. Wait for HTTPS certificate provisioning and enable Enforce HTTPS when available.
+
+GOOGLE SEARCH CONSOLE
+---------------------
+1. Open https://search.google.com/search-console/
+2. Add a Domain property for mrchaelitdepartment.com (recommended) and verify it using the DNS TXT record Google provides.
+3. Alternatively, add a URL-prefix property for https://www.mrchaelitdepartment.com/ and verify using an available method.
+4. After the site is live and verified, open Sitemaps.
+5. Submit: sitemap.xml
+6. Use URL Inspection to test the homepage and important service pages, then request indexing.
+7. Check Pages / Indexing reports over the following days and weeks for crawl or indexing issues.
+
+IMPORTANT SEO NOTES
+-------------------
+- A sitemap helps Google discover URLs; it does not guarantee indexing or ranking.
+- Google chooses canonical URLs and can ignore a declared canonical if signals conflict.
+- All URLs in sitemap and canonical tags must resolve successfully (HTTP 200) on the live domain.
+- If any page is not intended for public search, remove it from sitemap and apply noindex intentionally.
+- Ensure navigation links point to the canonical public URLs.
+- Keep pages useful and distinct. Do not create thin doorway pages just to target keywords.
+- Do not keyword-stuff page titles or descriptions.
+- Search performance and indexing may take days or weeks.
+- This is on-page technical SEO preparation, not a guarantee of first-page rankings.
+
+PRE-LAUNCH CHECKLIST
+--------------------
+[ ] www.mrchaelitdepartment.com resolves to GitHub Pages.
+[ ] HTTPS works without certificate warnings.
+[ ] Homepage and all 12 other sitemap URLs return HTTP 200.
+[ ] sitemap.xml opens in a browser.
+[ ] robots.txt opens in a browser.
+[ ] No unwanted noindex directives exist.
+[ ] Images and videos load after deployment.
+[ ] Navigation links work.
+[ ] Google Search Console property is verified.
+[ ] sitemap.xml submitted in Search Console.

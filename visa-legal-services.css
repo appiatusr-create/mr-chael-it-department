@@ -1,0 +1,568 @@
+
+/* Visa & Legal Documentation Assistance — bespoke 3D service experience */
+:root{--visa-navy:#071b36;--visa-deep:#03111f;--visa-teal:#08d6d0;--visa-cyan:#72f4ef;--visa-gold:#f5b14a}
+.visa-page{background:#f5f8fc;color:#122b4c;overflow:hidden}
+.visa-hero{position:relative;min-height:690px;padding:75px max(6vw,calc((100vw - 1240px)/2)) 65px;display:grid;grid-template-columns:1.03fr .97fr;gap:34px;align-items:center;background:radial-gradient(ellipse at 72% 44%,#164c68 0,#092744 35%,#06182d 72%,#03111f 100%);color:#fff;isolation:isolate}
+.visa-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,#041426 0%,#041426e8 43%,transparent 100%);z-index:-1}
+.visa-hero-copy{max-width:650px;position:relative;z-index:2}
+.visa-backlink{display:inline-block;color:#b9d9e7;text-decoration:none;font-size:13px;margin-bottom:30px}
+.visa-eyebrow,.visa-kicker{font:800 11px/1.5 "DM Sans",sans-serif;letter-spacing:.18em;color:#d59a43;text-transform:uppercase}
+.visa-eyebrow{display:flex;align-items:center;gap:11px}.visa-eyebrow span{width:28px;height:3px;background:#13d8d1;border-radius:5px}
+.visa-hero h1{font:800 clamp(42px,5.3vw,72px)/1.02 Manrope,sans-serif;letter-spacing:-.055em;margin:22px 0;color:#fff}
+.visa-hero h1 em,.visa-intro-band h2 em,.visa-section-heading h2 em,.visa-process h2 em,.visa-important h2 em,.visa-final-cta h2 em{font-style:normal;color:#22d7d0}
+.visa-lead{font:700 20px/1.45 Manrope,sans-serif;color:#e9f5fc;max-width:590px}
+.visa-intro{font:400 14px/1.9 "DM Sans",sans-serif;color:#c1d5e3;max-width:580px}
+.visa-hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}
+.visa-btn{display:inline-flex;align-items:center;justify-content:center;gap:13px;text-decoration:none;border:1px solid transparent;border-radius:999px;padding:14px 21px;font:800 12px Manrope,sans-serif;transition:transform .2s,box-shadow .2s}
+.visa-btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px #00101d35}
+.visa-btn-orange{background:linear-gradient(135deg,#ffbf60,#f18a31);color:#1c2632}
+.visa-btn-outline{border-color:#6c9eae;color:#fff;background:#ffffff0b}
+.visa-trust-points{display:flex;gap:20px;flex-wrap:wrap;color:#b7cedc;font-size:10px;letter-spacing:.04em}
+.visa-trust-points b{color:#21d9d3;margin-right:6px}
+.visa-hero-art{position:relative;min-height:515px;display:grid;place-items:center;perspective:1200px}
+.visa-hero-art:before{content:"";position:absolute;width:min(90%,500px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#19cfc855,#0aa6bb16 42%,transparent 70%);filter:blur(8px)}
+.visa-art-glow{position:absolute;inset:9% 2%;border:1px solid #5ef5eb38;border-radius:48% 52% 42% 58%;transform:rotate(-12deg);box-shadow:0 0 50px #08c8d52b,inset 0 0 40px #08c8d51c}
+.visa-hero-art>img{position:relative;z-index:1;width:min(100%,440px);max-height:555px;object-fit:contain;border-radius:28px;box-shadow:0 35px 75px #0009,0 0 0 1px #9afff133;transform:rotateY(-8deg) rotateX(2deg);transition:transform .5s}
+.visa-hero-art:hover>img{transform:rotateY(0) rotateX(0) translateY(-5px)}
+.visa-floating-note{position:absolute;z-index:3;display:flex;flex-direction:column;gap:4px;padding:13px 16px;border:1px solid #8bf9ef72;border-radius:15px;background:linear-gradient(145deg,#0b5265e8,#061a32ed);box-shadow:0 14px 35px #0007;backdrop-filter:blur(12px);color:#fff}
+.visa-floating-note span{color:#6ff9ec;font-size:21px}.visa-floating-note b{font:800 11px Manrope}.visa-floating-note small{font:500 9px "DM Sans";color:#b6d7e3}
+.visa-note-one{top:12%;right:-1%;transform:rotate(5deg)}.visa-note-two{bottom:12%;left:-2%;transform:rotate(-5deg)}
+.visa-hand-cue{position:absolute;right:8%;bottom:7%;z-index:4;font-size:48px;filter:drop-shadow(0 8px 10px #0009);transform:rotate(-25deg);animation:visaHandFloat 3.2s ease-in-out infinite;pointer-events:none}
+@keyframes visaHandFloat{0%,100%{transform:translateY(0) rotate(-25deg)}50%{transform:translateY(-12px) rotate(-18deg)}}
+.visa-intro-band,.visa-section-heading,.visa-process,.visa-important,.visa-final-cta{max-width:1240px;margin:auto;padding-left:28px;padding-right:28px}
+.visa-intro-band{padding-top:85px;padding-bottom:78px;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.visa-intro-band h2,.visa-section-heading h2,.visa-process h2,.visa-important h2,.visa-final-cta h2{font:800 clamp(32px,4vw,48px)/1.1 Manrope;letter-spacing:-.045em;color:#102b4b;margin:12px 0}
+.visa-intro-band h2 em,.visa-section-heading h2 em,.visa-process h2 em{color:#087d91}
+.visa-intro-band>p{font:400 14px/2 "DM Sans";color:#65758a;margin:0}
+.visa-services-section{padding:78px 0 95px;background:linear-gradient(180deg,#eaf3fa,#f7f9fc 55%,#e8f2f8)}
+.visa-section-heading{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:36px}
+.visa-section-heading>p{max-width:390px;color:#65758a;font:400 13px/1.9 "DM Sans";margin:0 0 8px}
+.visa-card-grid{max-width:1240px;padding:0 28px;margin:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.visa-card{position:relative;min-height:250px;padding:23px 21px 20px;text-align:left;color:#fff;border:1px solid #a3e9ed;border-radius:22px;overflow:hidden;cursor:pointer;background:linear-gradient(145deg,#0c6074 0%,#06324d 52%,#06182d 100%);box-shadow:0 15px 28px #082b4825,inset 0 1px 0 #ffffff50;display:flex;flex-direction:column;justify-content:space-between;transform-style:preserve-3d;transition:transform .35s,box-shadow .35s,border-color .35s}
+.visa-card:before{content:"";position:absolute;inset:-40% -20% auto;height:190px;background:radial-gradient(ellipse,#5ef8e75c,transparent 68%);transform:rotate(-17deg);pointer-events:none}
+.visa-card:after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,#ffffff0b,transparent 45%,#00d8d11c);pointer-events:none}
+.visa-card:hover,.visa-card.is-active{transform:translateY(-9px) rotateX(4deg) rotateY(-3deg);border-color:#f5c65d;box-shadow:0 25px 42px #062d4b36,0 0 0 2px #f6c65d55}
+.visa-card-top{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1}
+.visa-card-index{font:800 12px Manrope;letter-spacing:.13em;color:#f6c65d}
+.visa-card-icon{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:27px;color:#063d58;background:linear-gradient(145deg,#eaffff,#78e9e6);box-shadow:0 9px 20px #001b2b55;transform:translateZ(24px) rotate(-7deg)}
+.visa-card-title{position:relative;z-index:1;font:800 17px/1.35 Manrope;max-width:250px;margin:35px 0 22px;transform:translateZ(18px)}
+.visa-card-action{position:relative;z-index:1;border-top:1px solid #ffffff38;padding-top:13px;display:flex;justify-content:space-between;align-items:center;color:#bce9e8;font:700 10px "DM Sans";letter-spacing:.07em;text-transform:uppercase}
+.visa-card-action b{width:29px;height:29px;border-radius:50%;background:#f5c65d;color:#16334a;display:grid;place-items:center;font-size:15px}
+.visa-detail-panel{max-width:1184px;margin:42px auto 0;padding:0 28px;display:grid;grid-template-columns:1.4fr .8fr;gap:22px;scroll-margin-top:110px}
+.visa-detail-panel[hidden]{display:none}
+.visa-detail-main,.visa-detail-side{border-radius:25px;padding:35px;background:#fff;border:1px solid #dce8f1;box-shadow:0 18px 45px #12385a12}
+.visa-detail-main h2{font:800 clamp(25px,3vw,38px)/1.2 Manrope;color:#112d4d;margin:12px 0}
+.visa-detail-intro{font:400 14px/1.9 "DM Sans";color:#5e7187;max-width:800px}
+.visa-detail-main h3,.visa-detail-side h3{font:800 17px Manrope;color:#153656;margin:25px 0 12px}
+.visa-detail-main ul{padding-left:20px;display:grid;gap:10px;color:#52677d;font:400 13px/1.75 "DM Sans"}
+.visa-detail-main li::marker{color:#0c9d9e}
+.visa-detail-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:25px}
+.visa-close-detail{border:0;background:none;color:#557087;font:700 12px "DM Sans";cursor:pointer}
+.visa-detail-side{background:linear-gradient(145deg,#08223c,#0c5265);color:#fff}
+.visa-detail-side .visa-kicker{color:#79e8df}.visa-detail-side h3{color:#fff}.visa-detail-side>p:not(.visa-kicker){font:400 13px/1.9 "DM Sans";color:#d3e7ed}
+.visa-side-icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:#f5c65d;color:#17334c;font-size:22px}
+.visa-side-note{border-top:1px solid #ffffff38;margin-top:24px;padding-top:17px;color:#b8d7df;font:500 11px/1.8 "DM Sans"}
+.visa-process{padding-top:90px;padding-bottom:90px;display:grid;grid-template-columns:.9fr 1.4fr;gap:65px}
+.visa-process>div:first-child>p:last-child{font:400 13px/1.9 "DM Sans";color:#65758a;max-width:350px}
+.visa-process-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.visa-process-steps article{border-top:3px solid #13aeb2;padding-top:18px}
+.visa-process-steps article>b{font:800 25px Manrope;color:#0a929e}
+.visa-process-steps h3{font:800 14px Manrope;color:#153656}.visa-process-steps p{font:400 11px/1.8 "DM Sans";color:#697a8d}
+.visa-important{display:grid;grid-template-columns:65px 1fr;gap:22px;align-items:start;padding-top:45px;padding-bottom:55px;margin-bottom:75px;background:#fff3e6;border:1px solid #f2d7b8;border-radius:24px}
+.visa-important-mark{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#f4b14f;color:#402d12;font:900 25px Manrope}
+.visa-important h2{font-size:30px}.visa-important h2 em{color:#b56b20}.visa-important>div:last-child>p:last-child{max-width:950px;color:#6d5b48;font:400 12px/1.9 "DM Sans"}
+.visa-final-cta{padding-top:10px;padding-bottom:100px;display:flex;align-items:center;justify-content:space-between;gap:35px}
+.visa-final-cta>div>p:last-child{font:400 13px/1.9 "DM Sans";color:#66788b;max-width:520px}
+@media(max-width:1000px){.visa-hero{grid-template-columns:1fr 1fr;padding-left:35px;padding-right:35px}.visa-card-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.visa-process{grid-template-columns:1fr;gap:25px}}
+@media(max-width:700px){.visa-hero{grid-template-columns:1fr;padding:38px 22px 55px;gap:10px}.visa-hero-art{min-height:380px}.visa-hero-art>img{width:min(82%,360px);max-height:410px}.visa-floating-note{padding:10px 12px}.visa-note-one{right:0}.visa-note-two{left:0}.visa-hand-cue{font-size:37px}.visa-intro-band{grid-template-columns:1fr;gap:15px;padding:58px 23px}.visa-section-heading{display:block}.visa-section-heading>p{margin-top:12px}.visa-card-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0 15px}.visa-card{min-height:220px;padding:17px 15px;border-radius:18px}.visa-card-title{font-size:14px;margin:25px 0 17px}.visa-card-icon{width:45px;height:45px}.visa-detail-panel{grid-template-columns:1fr;padding:0 15px}.visa-detail-main,.visa-detail-side{padding:24px}.visa-process{padding:65px 23px}.visa-process-steps{grid-template-columns:1fr;gap:8px}.visa-important{margin:0 15px 55px;padding:25px 20px;grid-template-columns:42px 1fr;gap:13px}.visa-important-mark{width:38px;height:38px}.visa-important h2{font-size:25px}.visa-final-cta{padding:0 23px 70px;display:block}.visa-final-cta>.visa-btn{margin-top:18px}}
+@media(max-width:390px){.visa-card-grid{grid-template-columns:1fr}.visa-card{min-height:185px}}
+@media(prefers-reduced-motion:reduce){.visa-hand-cue{animation:none}.visa-card,.visa-hero-art>img{transition:none}}
+
+
+/* Version 106 visual refinement: supplied passport-holder background */
+.visa-hero{
+  background:
+    linear-gradient(90deg,rgba(3,22,43,.94) 0%,rgba(5,37,67,.88) 48%,rgba(5,39,70,.60) 100%),
+    url("assets/visa-passport-background-v107.webp") center 43% / cover no-repeat,
+    linear-gradient(135deg,#0b4b82,#071b36);
+}
+.visa-hero:before{
+  background:linear-gradient(105deg,rgba(2,18,36,.82) 0%,rgba(5,35,63,.52) 54%,rgba(4,36,68,.28) 100%);
+}
+.visa-hero-art>img{
+  object-fit:contain;
+  filter:drop-shadow(0 28px 40px rgba(0,0,0,.55));
+}
+.visa-card{padding-top:24px}
+.visa-card-title{margin-top:42px}
+.visa-important{display:none!important}
+.visa-trust-points{display:none!important}
+.visa-card-index{display:none!important}
+@media(max-width:700px){
+ .visa-hero{background-position:center,62% center,center}
+ .visa-card-title{margin-top:32px}
+}
+
+
+/* VERSION 108 — continuously moving 3D visa-service carousel */
+.visa-carousel{position:relative;max-width:1380px;margin:20px auto 0;padding:0 58px;min-height:490px;display:flex;align-items:center;perspective:1500px;isolation:isolate}
+.visa-card-grid{position:relative;width:100%;height:470px;max-width:none;padding:0;margin:0;display:block;overflow:visible;transform-style:preserve-3d}
+.visa-card-grid .visa-card{position:absolute;left:50%;top:50%;width:min(286px,25vw);height:390px;min-height:390px;margin:0;transform:translate(-50%,-50%) translateX(var(--card-x,0px)) translateY(var(--card-y,0px)) rotateY(var(--card-rotate,0deg)) scale(var(--card-scale,1));opacity:var(--card-opacity,1);transform-origin:center center;transition:transform 1050ms cubic-bezier(.22,.72,.18,1),opacity 850ms ease,box-shadow 850ms ease,border-color 850ms ease;backface-visibility:hidden;will-change:transform,opacity}
+.visa-card-grid .visa-card.is-centre{border:2px solid #f5c65d;box-shadow:0 30px 65px rgba(2,23,43,.34),0 0 0 5px rgba(245,198,93,.18),inset 0 1px 0 #ffffff75}
+.visa-card-grid .visa-card.is-centre .visa-card-icon{transform:translateZ(32px) rotate(-7deg) scale(1.06)}
+.visa-carousel-control{position:absolute;z-index:150;top:50%;transform:translateY(-50%);width:48px;height:48px;border:1px solid #ffffffb8;border-radius:50%;background:#fff;color:#0876a7;font-size:30px;line-height:1;cursor:pointer;box-shadow:0 8px 24px rgba(6,42,68,.18);transition:transform .25s,background .25s}
+.visa-carousel-control:hover{transform:translateY(-50%) scale(1.09);background:#fff8e8}
+.visa-carousel-prev{left:8px}.visa-carousel-next{right:8px}
+@media(max-width:700px){.visa-carousel{padding:0 37px;min-height:400px;margin-top:12px}.visa-card-grid{height:390px}.visa-card-grid .visa-card{width:min(230px,64vw);height:320px;min-height:320px;padding:17px 15px}.visa-card-grid .visa-card-title{font-size:15px;margin:25px 0 17px}.visa-carousel-control{width:38px;height:38px;font-size:25px}.visa-carousel-prev{left:0}.visa-carousel-next{right:0}}
+@media(max-width:390px){.visa-carousel{padding:0 31px;min-height:365px}.visa-card-grid{height:350px}.visa-card-grid .visa-card{width:min(205px,68vw);height:295px;min-height:295px}}
+@media(prefers-reduced-motion:reduce){.visa-card-grid .visa-card{transition:none!important}}
+
+
+/* VERSION 109 — single featured service, no side previews */
+.visa-carousel{
+  min-height:510px;
+  max-width:1000px;
+  padding:0 66px;
+  perspective:1400px;
+}
+.visa-card-grid{
+  height:490px;
+  overflow:hidden;
+  display:block;
+  position:relative;
+  transform-style:preserve-3d;
+}
+.visa-card-grid .visa-card{
+  position:absolute;
+  left:50%;
+  top:50%;
+  width:min(470px,78vw);
+  height:430px;
+  min-height:430px;
+  margin:0;
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+  transform:translate(-50%,-50%) translateY(36px) rotateX(-9deg) scale(.78);
+  transition:opacity 420ms ease,transform 650ms cubic-bezier(.2,.75,.2,1),visibility 0s linear 650ms,box-shadow 500ms ease;
+  filter:blur(2px);
+}
+.visa-card-grid .visa-card.is-centre{
+  opacity:1;
+  visibility:visible;
+  pointer-events:auto;
+  transform:translate(-50%,-50%) translateY(0) rotateX(0) scale(1);
+  filter:blur(0);
+  transition:opacity 420ms ease,transform 650ms cubic-bezier(.2,.75,.2,1),visibility 0s,box-shadow 500ms ease;
+  border:2px solid #f5c65d;
+  box-shadow:0 34px 75px rgba(2,23,43,.30),0 0 0 5px rgba(245,198,93,.15),inset 0 1px 0 #ffffff75;
+}
+.visa-card-grid .visa-card.is-leaving{
+  opacity:0;
+  visibility:visible;
+  transform:translate(-50%,-50%) translateY(-38px) rotateX(10deg) scale(.82);
+  filter:blur(5px);
+}
+.visa-card-grid .visa-card.is-centre .visa-card-title{
+  max-width:390px;
+  font-size:clamp(20px,2.2vw,25px);
+  margin-top:42px;
+}
+.visa-carousel-control{
+  width:54px;height:54px;
+  font-size:32px;
+}
+.visa-carousel-prev{left:0}
+.visa-carousel-next{right:0}
+@media(max-width:700px){
+ .visa-carousel{min-height:420px;padding:0 45px}
+ .visa-card-grid{height:400px}
+ .visa-card-grid .visa-card{width:min(360px,78vw);height:350px;min-height:350px}
+ .visa-card-grid .visa-card.is-centre .visa-card-title{font-size:19px;margin-top:30px}
+ .visa-carousel-control{width:42px;height:42px;font-size:26px}
+}
+@media(max-width:390px){
+ .visa-carousel{padding:0 38px;min-height:380px}
+ .visa-card-grid{height:360px}
+ .visa-card-grid .visa-card{height:320px;min-height:320px}
+}
+@media(prefers-reduced-motion:reduce){
+ .visa-card-grid .visa-card,.visa-card-grid .visa-card.is-centre,.visa-card-grid .visa-card.is-leaving{transition:none!important;filter:none}
+}
+
+
+/* VERSION 110 — service cards fly in from a corner; each service owns a full-section colour theme */
+.visa-services-section{
+ --theme-light:#dff5f4;--theme-mid:#b9e8e7;--theme-deep:#0b5260;--theme-accent:#f2c75c;
+ background:linear-gradient(135deg,var(--theme-light) 0%,var(--theme-mid) 46%,#f8fbff 100%)!important;
+ transition:background 900ms cubic-bezier(.2,.7,.2,1),color 700ms ease;
+}
+.visa-services-section .visa-section-heading .visa-kicker,
+.visa-services-section .visa-section-heading h2{transition:color 700ms ease}
+.visa-card-grid .visa-card{
+ opacity:0;visibility:hidden;pointer-events:none;
+ transform:translate(-50%,-50%) translate(58vw,48vh) rotate(18deg) scale(.22);
+ transform-origin:center center;
+ transition:transform 900ms cubic-bezier(.16,.78,.2,1),opacity 650ms ease,visibility 0s linear 900ms,box-shadow 700ms ease,background 850ms ease;
+ background:linear-gradient(145deg,var(--card-light,#dff5f4) 0%,var(--card-mid,#b9e8e7) 34%,var(--card-deep,#0b5260) 100%)!important;
+ border-color:var(--card-accent,#f2c75c)!important;
+}
+.visa-card-grid .visa-card.is-centre{
+ opacity:1;visibility:visible;pointer-events:auto;
+ transform:translate(-50%,-50%) translate(0,0) rotate(0deg) scale(1);
+ transition:transform 900ms cubic-bezier(.16,.78,.2,1),opacity 650ms ease,visibility 0s,box-shadow 700ms ease,background 850ms ease;
+}
+.visa-card-grid .visa-card.is-entering{
+ opacity:0;
+ transform:translate(-50%,-50%) translate(58vw,48vh) rotate(18deg) scale(.22);
+}
+.visa-card-grid .visa-card.is-leaving{
+ opacity:0;visibility:visible;pointer-events:none;
+ transform:translate(-50%,-50%) translate(-58vw,-48vh) rotate(-18deg) scale(.22);
+ transition:transform 780ms cubic-bezier(.65,0,.85,.35),opacity 620ms ease,visibility 0s,background 850ms ease;
+}
+.visa-card-grid .visa-card.is-centre .visa-card-title,
+.visa-card-grid .visa-card.is-centre .visa-card-action{color:#fff}
+.visa-card-grid .visa-card.is-centre .visa-card-action b{background:var(--card-accent,#f2c75c);color:var(--card-deep,#0b5260)}
+.visa-carousel-control{border-color:var(--theme-accent)!important;color:var(--theme-deep)!important}
+.visa-carousel-control:hover{background:var(--theme-light)!important}
+@media(max-width:700px){
+ .visa-card-grid .visa-card.is-entering{transform:translate(-50%,-50%) translate(65vw,55vh) rotate(16deg) scale(.2)}
+ .visa-card-grid .visa-card.is-leaving{transform:translate(-50%,-50%) translate(-65vw,-55vh) rotate(-16deg) scale(.2)}
+}
+@media(prefers-reduced-motion:reduce){
+ .visa-services-section,.visa-card-grid .visa-card,.visa-card-grid .visa-card.is-centre,.visa-card-grid .visa-card.is-entering,.visa-card-grid .visa-card.is-leaving{transition:none!important}
+}
+
+
+/* VERSION 111 — automatic details, pronounced corner entrance and deeper colour themes */
+.visa-services-section{
+ background:
+  radial-gradient(ellipse at 8% 8%,color-mix(in srgb,var(--theme-mid) 70%,transparent),transparent 48%),
+  linear-gradient(128deg,var(--theme-deep) 0%,var(--theme-mid) 58%,#071426 100%)!important;
+ color:#fff;
+ transition:background 1050ms cubic-bezier(.2,.7,.2,1);
+}
+.visa-services-section .visa-section-heading h2,
+.visa-services-section .visa-section-heading>p,
+.visa-services-section .visa-section-heading .visa-kicker{color:#fff!important}
+.visa-card-grid .visa-card{
+ background:linear-gradient(145deg,var(--card-light,#173f78) 0%,var(--card-mid,#0a2854) 38%,var(--card-deep,#061632) 100%)!important;
+ border:1px solid color-mix(in srgb,var(--card-accent,#f5c65d) 72%,white)!important;
+ box-shadow:0 24px 55px rgba(0,0,0,.34),inset 0 1px 0 #ffffff50;
+}
+.visa-card-grid .visa-card.is-centre{
+ box-shadow:0 35px 85px rgba(0,0,0,.48),0 0 0 3px color-mix(in srgb,var(--card-accent,#f5c65d) 55%,transparent),inset 0 1px 0 #ffffff75;
+}
+.visa-card-grid .visa-card.is-entering{
+ opacity:0;
+ transform:translate(-50%,-50%) translate(100vw,100vh) rotate(28deg) scale(.12);
+}
+.visa-card-grid .visa-card.is-leaving{
+ opacity:0;visibility:visible;pointer-events:none;
+ transform:translate(-50%,-50%) translate(-100vw,-100vh) rotate(-28deg) scale(.12);
+ transition:transform 920ms cubic-bezier(.65,0,.85,.35),opacity 680ms ease,visibility 0s,background 900ms ease;
+}
+.visa-card-grid .visa-card.is-centre{
+ opacity:1;visibility:visible;pointer-events:auto;
+ transform:translate(-50%,-50%) translate(0,0) rotate(0deg) scale(1);
+}
+.visa-detail-panel{
+ margin-top:34px;
+ border:1px solid color-mix(in srgb,var(--theme-accent) 58%,white);
+ border-radius:26px;
+ box-shadow:0 28px 70px rgba(1,12,28,.24);
+ background:linear-gradient(135deg,#fff 0%,#f4f7fb 100%);
+ animation:visaDetailsReveal .65s cubic-bezier(.2,.75,.2,1) both;
+}
+.visa-detail-panel[hidden]{display:none!important}
+.visa-detail-panel .visa-kicker span{color:var(--theme-deep)}
+.visa-detail-actions{gap:12px}
+@keyframes visaDetailsReveal{
+ from{opacity:0;transform:translateY(22px) scale(.985)}
+ to{opacity:1;transform:translateY(0) scale(1)}
+}
+@media(max-width:700px){
+ .visa-card-grid .visa-card.is-entering{transform:translate(-50%,-50%) translate(100vw,100vh) rotate(24deg) scale(.12)}
+ .visa-card-grid .visa-card.is-leaving{transform:translate(-50%,-50%) translate(-100vw,-100vh) rotate(-24deg) scale(.12)}
+}
+@media(prefers-reduced-motion:reduce){
+ .visa-detail-panel{animation:none!important}
+}
+
+/* Ensure the corner-entry state takes precedence over the centred state during animation. */
+.visa-card-grid .visa-card.is-centre.is-entering{
+ opacity:0;
+ visibility:visible;
+ transform:translate(-50%,-50%) translate(100vw,100vh) rotate(28deg) scale(.12);
+}
+
+
+/* VERSION 112 — autonomous corner-to-centre service presentation */
+.visa-carousel-control{display:none!important}
+.visa-carousel{padding-left:0!important;padding-right:0!important}
+.visa-card-grid .visa-card{
+ transition:transform 1650ms cubic-bezier(.18,.78,.18,1),opacity 1100ms ease,visibility 0s linear 1650ms,box-shadow 850ms ease,background 950ms ease!important;
+}
+.visa-card-grid .visa-card.is-centre{
+ transition:transform 1650ms cubic-bezier(.18,.78,.18,1),opacity 1100ms ease,visibility 0s,box-shadow 850ms ease,background 950ms ease!important;
+}
+.visa-card-grid .visa-card.is-centre.is-entering{
+ opacity:0!important;visibility:visible!important;
+ transform:translate(-50%,-50%) translate(100vw,100vh) rotate(30deg) scale(.10)!important;
+}
+.visa-card-grid .visa-card.is-leaving{
+ opacity:0!important;visibility:visible!important;pointer-events:none!important;
+ transform:translate(-50%,-50%) translate(-100vw,-100vh) rotate(-30deg) scale(.10)!important;
+ transition:transform 850ms cubic-bezier(.65,0,.85,.35),opacity 720ms ease,visibility 0s,background 900ms ease!important;
+}
+.visa-card-grid .visa-card.is-centre:not(.is-entering){
+ opacity:1!important;visibility:visible!important;
+ transform:translate(-50%,-50%) translate(0,0) rotate(0deg) scale(1)!important;
+}
+.visa-card-grid .visa-card .visa-card-action{font-size:11px;letter-spacing:.04em}
+.visa-card-grid .visa-card .visa-card-action b{font-size:13px}
+.visa-services-section.visa-carousel-paused .visa-card-grid .visa-card.is-centre{
+ box-shadow:0 35px 85px rgba(0,0,0,.5),0 0 0 4px var(--theme-accent),inset 0 1px 0 #ffffff80;
+}
+@media(prefers-reduced-motion:reduce){
+ .visa-card-grid .visa-card,.visa-card-grid .visa-card.is-centre,.visa-card-grid .visa-card.is-leaving{transition:none!important}
+}
+
+
+/* VERSION 113 — vary the entrance and exit corner across the service sequence.
+   Services alternate between lower-right, upper-left, lower-left and upper-right. */
+.visa-card-grid .visa-card.is-centre.is-entering.corner-bottom-right{
+ transform:translate(-50%,-50%) translate(105vw,95vh) rotate(30deg) scale(.10)!important;
+}
+.visa-card-grid .visa-card.is-centre.is-entering.corner-top-left{
+ transform:translate(-50%,-50%) translate(-105vw,-95vh) rotate(-30deg) scale(.10)!important;
+}
+.visa-card-grid .visa-card.is-centre.is-entering.corner-bottom-left{
+ transform:translate(-50%,-50%) translate(-105vw,95vh) rotate(-30deg) scale(.10)!important;
+}
+.visa-card-grid .visa-card.is-centre.is-entering.corner-top-right{
+ transform:translate(-50%,-50%) translate(105vw,-95vh) rotate(30deg) scale(.10)!important;
+}
+.visa-card-grid .visa-card.is-leaving.corner-bottom-right{
+ transform:translate(-50%,-50%) translate(105vw,95vh) rotate(30deg) scale(.10)!important;
+}
+.visa-card-grid .visa-card.is-leaving.corner-top-left{
+ transform:translate(-50%,-50%) translate(-105vw,-95vh) rotate(-30deg) scale(.10)!important;
+}
+.visa-card-grid .visa-card.is-leaving.corner-bottom-left{
+ transform:translate(-50%,-50%) translate(-105vw,95vh) rotate(-30deg) scale(.10)!important;
+}
+.visa-card-grid .visa-card.is-leaving.corner-top-right{
+ transform:translate(-50%,-50%) translate(105vw,-95vh) rotate(30deg) scale(.10)!important;
+}
+
+
+/* Version 115: real service photographs inside the animated service cards */
+.visa-card{isolation:isolate;background:linear-gradient(145deg,var(--card-light),var(--card-mid) 55%,var(--card-deep));}
+.visa-card-photo{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;object-position:center center;z-index:-1;pointer-events:none;filter:saturate(1.06) contrast(1.02);box-shadow:0 22px 36px rgba(0,0,0,.38);}
+.visa-card:after{z-index:0;background:linear-gradient(180deg,rgba(3,14,28,.06) 0%,rgba(3,14,28,.12) 28%,rgba(3,14,28,.78) 66%,rgba(3,14,28,.96) 100%);}
+.visa-card:before{z-index:0;inset:-40% -20% auto;height:190px;}
+.visa-card-top,.visa-card-title,.visa-card-action{z-index:2;}
+ .visa-card.has-photo .visa-card-icon{display:none;}
+.visa-card{box-shadow:0 20px 34px rgba(4,20,40,.34),0 7px 16px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.28);}
+.visa-card:hover,.visa-card.is-active{box-shadow:0 30px 48px rgba(2,15,35,.48),0 12px 22px rgba(0,0,0,.28),0 0 0 2px #f6c65d66;}
+
+/* Version 116 — frameless service photography with visible soft shadows */
+.visa-card.has-photo{
+  border:0!important;
+  outline:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  overflow:visible!important;
+}
+.visa-card.has-photo:before{display:none!important}
+.visa-card.has-photo:after{
+  background:linear-gradient(180deg,rgba(3,14,28,0) 0%,rgba(3,14,28,.04) 42%,rgba(3,14,28,.72) 76%,rgba(3,14,28,.94) 100%)!important;
+  border-radius:0!important;
+}
+.visa-card.has-photo .visa-card-photo{
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:contain!important;
+  object-position:center center!important;
+  border-radius:0!important;
+  filter:drop-shadow(0 22px 20px rgba(0,0,0,.48)) drop-shadow(0 8px 8px rgba(0,0,0,.28))!important;
+  box-shadow:none!important;
+}
+.visa-card.has-photo .visa-card-title,
+.visa-card.has-photo .visa-card-action{ text-shadow:0 2px 9px rgba(0,0,0,.85); }
+.visa-card.has-photo:hover,
+.visa-card.has-photo.is-active{
+  border:0!important;
+  box-shadow:none!important;
+}
+
+/* Version 117 — aviation-inspired closing banner replaces the numbered process and old white CTA */
+.visa-flight-banner{position:relative;isolation:isolate;overflow:hidden;max-width:1240px;margin:68px auto 88px;padding:clamp(34px,5vw,68px);min-height:360px;border-radius:30px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px;color:#fff;background-image:linear-gradient(90deg,rgba(3,25,65,.88) 0%,rgba(4,48,94,.62) 48%,rgba(5,48,90,.12) 100%),url("assets/airline-sunset-background.webp");background-size:cover;background-position:center 52%;background-repeat:no-repeat;box-shadow:0 28px 65px rgba(5,48,91,.22)}
+.visa-flight-banner:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(2,24,61,.34) 0%,rgba(3,45,88,.18) 52%,rgba(3,44,82,.04) 100%);}
+.visa-flight-banner:after{content:"";position:absolute;z-index:-1;width:70%;height:150%;right:-12%;top:-32%;border:1px solid rgba(255,255,255,.28);border-radius:50%;transform:rotate(-18deg);box-shadow:0 0 0 28px rgba(255,255,255,.045),0 0 0 58px rgba(255,255,255,.035)}
+.visa-flight-copy{max-width:590px;position:relative;z-index:2}.visa-flight-eyebrow{font:800 11px/1.5 "DM Sans";letter-spacing:.2em;color:#ffd58e;margin:0 0 17px}.visa-flight-copy h2{font:800 clamp(30px,4vw,48px)/1.08 Manrope,sans-serif;letter-spacing:-.045em;color:#fff;margin:0 0 18px}.visa-flight-copy h2 em{font-style:normal;color:#ffd18b}.visa-flight-copy>p:not(.visa-flight-eyebrow){max-width:510px;color:#e0f1ff;font:400 14px/1.9 "DM Sans";margin:0 0 25px}.visa-flight-btn{display:inline-flex;align-items:center;gap:22px;padding:14px 21px;border-radius:999px;background:linear-gradient(135deg,#ffd58e,#f6a64c);color:#15385c;text-decoration:none;font:800 12px Manrope;box-shadow:0 12px 28px #001b3d40;transition:transform .2s,box-shadow .2s}.visa-flight-btn:hover{transform:translateY(-3px);box-shadow:0 17px 34px #001b3d55}.visa-flight-btn span{font-size:18px}.visa-flight-art{position:relative;min-height:250px;display:grid;place-items:center}.visa-flight-art svg{position:relative;z-index:2;width:min(100%,570px);filter:drop-shadow(0 24px 22px rgba(1,26,56,.38));transform:rotate(-5deg)}.visa-flight-sun{position:absolute;width:190px;height:190px;border-radius:50%;right:12%;top:0;background:radial-gradient(circle,#fff7d7 0%,#ffd27b 38%,rgba(255,187,91,.12) 72%,transparent 74%);filter:blur(1px)}.visa-flight-route{position:absolute;width:110%;height:72%;border:2px dashed rgba(255,255,255,.5);border-color:rgba(255,255,255,.58) transparent transparent transparent;border-radius:50%;transform:rotate(-13deg);top:30%;left:-5%}.visa-flight-tag{position:absolute;bottom:2px;right:2%;padding:9px 13px;border:1px solid #ffffff55;border-radius:999px;background:#063b6e88;backdrop-filter:blur(8px);color:#e8f6ff;font:800 9px "DM Sans";letter-spacing:.14em}
+@media(max-width:760px){.visa-flight-banner{margin:48px 15px 65px;padding:34px 25px 26px;grid-template-columns:1fr;gap:4px;border-radius:23px}.visa-flight-copy h2{font-size:34px}.visa-flight-art{min-height:190px}.visa-flight-art svg{width:100%}.visa-flight-sun{width:130px;height:130px}.visa-flight-tag{font-size:8px;right:0}}
+
+/* v118: use the supplied airline photograph as the banner background */
+.visa-flight-art{display:none!important}
+.visa-flight-banner:after{border-color:rgba(255,255,255,.20);box-shadow:0 0 0 28px rgba(255,255,255,.025),0 0 0 58px rgba(255,255,255,.018)}
+
+
+/* V120: full-section video backdrop for the moving visa service carousel */
+.visa-services-section{
+ position:relative;
+ isolation:isolate;
+ overflow:hidden;
+ background:var(--theme-deep,#071a30);
+ transition:background-color .9s ease;
+}
+.visa-services-bg-video{
+ position:absolute;
+ inset:0;
+ z-index:-2;
+ width:100%;
+ height:100%;
+ object-fit:contain;
+ object-position:center center;
+ display:block;
+ pointer-events:none;
+ background:transparent;
+}
+.visa-services-bg-tint{
+ position:absolute;
+ inset:0;
+ z-index:-1;
+ pointer-events:none;
+ background:
+  linear-gradient(125deg,var(--theme-deep,#071a30) 0%,transparent 42%,var(--theme-mid,#123b52) 100%),
+  linear-gradient(0deg,rgba(3,13,29,.48),rgba(4,17,36,.30));
+ opacity:.38;
+ transition:background .9s ease,opacity .9s ease;
+}
+.visa-services-section>.visa-section-heading,
+.visa-services-section>.visa-carousel,
+.visa-services-section>.visa-detail-panel{
+ position:relative;
+ z-index:1;
+}
+.visa-services-section .visa-section-heading h2{color:#fff;text-shadow:0 3px 18px rgba(0,0,0,.42)}
+.visa-services-section .visa-section-heading h2 em{color:var(--theme-accent,#f5c65d)}
+.visa-services-section .visa-kicker{color:#ffe19a;text-shadow:0 2px 10px rgba(0,0,0,.45)}
+.visa-services-section .visa-section-heading>p{color:#f1f7ff}
+@media (max-width:700px){
+ .visa-services-bg-video{object-position:55% center}
+ .visa-services-bg-tint{opacity:.52;background:linear-gradient(180deg,rgba(3,13,29,.30),rgba(3,13,29,.46))}
+ .visa-services-section{padding-top:54px;padding-bottom:65px}
+}
+@media (prefers-reduced-motion:reduce){
+ .visa-services-bg-video{display:none}
+ .visa-services-section{background:linear-gradient(145deg,var(--theme-mid,#123b52),var(--theme-deep,#071a30))}
+}
+
+/* VERSION 122 — cinematic video treatment for the "right support" intro band */
+.visa-intro-video-band{
+ position:relative;
+ isolation:isolate;
+ overflow:hidden;
+ width:100%;
+ max-width:none;
+ min-height:390px;
+ padding:58px max(5vw,28px);
+ display:grid;
+ grid-template-columns:minmax(0,1.05fr) minmax(260px,.75fr);
+ align-items:center;
+ gap:28px;
+ background:#082d57;
+ color:#fff;
+}
+.visa-intro-video-backdrop{
+ position:absolute;
+ inset:0;
+ z-index:-3;
+ width:100%;
+ height:100%;
+ object-fit:cover;
+ object-position:center 48%;
+ opacity:.40;
+ filter:blur(2px) saturate(1.1);
+ transform:scale(1.04);
+}
+.visa-intro-video-shade{
+ position:absolute;
+ inset:0;
+ z-index:-2;
+ background:linear-gradient(105deg,rgba(3,24,58,.88) 0%,rgba(4,45,91,.64) 48%,rgba(3,35,71,.35) 100%);
+}
+.visa-intro-copy{position:relative;z-index:2;max-width:650px}
+.visa-intro-video-band .visa-kicker{
+ color:#ffd16a;
+ font-weight:800;
+ letter-spacing:.16em;
+ text-shadow:0 2px 12px rgba(0,0,0,.35);
+}
+.visa-intro-video-band h2{
+ color:#fff;
+ font:800 clamp(34px,4.1vw,54px)/1.08 Manrope,sans-serif;
+ letter-spacing:-.045em;
+ margin:14px 0 18px;
+ text-shadow:0 3px 20px rgba(0,0,0,.28);
+}
+.visa-intro-video-band h2 em{color:#63e3e0}
+.visa-intro-description{
+ max-width:610px;
+ color:#f0f7ff;
+ font:500 15px/1.85 "DM Sans",sans-serif;
+ margin:0;
+ text-shadow:0 2px 10px rgba(0,0,0,.35);
+}
+.visa-intro-video-feature{
+ position:relative;
+ z-index:1;
+ justify-self:center;
+ height:320px;
+ width:min(100%,245px);
+ border-radius:24px;
+ overflow:hidden;
+ background:rgba(5,27,55,.24);
+ box-shadow:0 24px 65px rgba(0,10,35,.38),0 0 0 1px rgba(255,255,255,.34);
+}
+.visa-intro-video-feature video{
+ display:block;
+ width:100%;
+ height:100%;
+ object-fit:contain;
+ object-position:center;
+ background:rgba(4,25,54,.18);
+}
+.visa-intro-video-glow{
+ position:absolute;
+ z-index:-1;
+ right:9%;
+ top:50%;
+ width:320px;
+ height:320px;
+ transform:translateY(-50%);
+ border-radius:50%;
+ background:radial-gradient(circle,rgba(65,218,235,.28),rgba(65,218,235,0) 68%);
+ pointer-events:none;
+}
+@media(max-width:700px){
+ .visa-intro-video-band{
+  min-height:0;
+  grid-template-columns:1fr;
+  gap:24px;
+  padding:48px 22px 42px;
+ }
+ .visa-intro-video-band h2{font-size:clamp(32px,9vw,43px)}
+ .visa-intro-description{font-size:14px;line-height:1.75}
+ .visa-intro-video-feature{height:300px;width:min(78vw,230px);justify-self:center}
+ .visa-intro-video-backdrop{object-position:center center;opacity:.34}
+ .visa-intro-video-shade{background:linear-gradient(180deg,rgba(3,24,58,.78),rgba(4,45,91,.52))}
+}
+@media(prefers-reduced-motion:reduce){
+ .visa-intro-video-backdrop,.visa-intro-video-feature video{display:none}
+ .visa-intro-video-band{background:linear-gradient(120deg,#082d57,#126c91)}
+}

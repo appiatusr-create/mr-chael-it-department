@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Michael Appiah | Founder & CEO of Mr Chael I.T Department</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<style id="ceo-full-bleed-video">
+/* Full-bleed video background for the existing CEO hero; content remains unchanged. */
+.ceo-hero.ceo-hero-video{
+ position:relative!important;
+ isolation:isolate;
+ overflow:hidden!important;
+ background:#07172e!important;
+ min-height:clamp(360px,42vw,620px);
+}
+.ceo-hero-video .ceo-hero-background-video{
+ position:absolute!important;
+ inset:0!important;
+ z-index:-2!important;
+ display:block!important;
+ width:100%!important;
+ height:100%!important;
+ max-width:none!important;
+ object-fit:cover!important;
+ object-position:center center!important;
+}
+.ceo-hero-video .ceo-hero-video-overlay{
+ position:absolute!important;
+ inset:0!important;
+ z-index:-1!important;
+ pointer-events:none;
+ background:linear-gradient(90deg,rgba(4,14,34,.82) 0%,rgba(5,25,52,.58) 48%,rgba(4,16,35,.32) 100%);
+}
+.ceo-hero-video .ceo-hero-copy,
+.ceo-hero-video .ceo-hero-mark{
+ position:relative!important;
+ z-index:1!important;
+}
+.ceo-hero-video .ceo-hero-copy{max-width: min(58%,680px)}
+.ceo-hero-video .ceo-hero-mark{flex-shrink:0}
+@media(max-width:700px){
+ .ceo-hero.ceo-hero-video{min-height:560px}
+ .ceo-hero-video .ceo-hero-background-video{object-position:center center}
+ .ceo-hero-video .ceo-hero-video-overlay{
+  background:linear-gradient(180deg,rgba(4,14,34,.72),rgba(4,14,34,.5));
+ }
+ .ceo-hero-video .ceo-hero-copy{max-width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+ .ceo-hero-video .ceo-hero-background-video{display:none!important}
+ .ceo-hero-video{background:#07172e!important}
+}
+</style>
+
+
+<style id="ceo-story-premium-section-style">
+/* CEO biography section: replace plain white background with a premium dark treatment. */
+.ceo-story.section{
+ position:relative!important;
+ isolation:isolate;
+ overflow:hidden;
+ background:
+   radial-gradient(ellipse at 12% 18%,rgba(255,153,82,.15),transparent 36%),
+   radial-gradient(ellipse at 88% 82%,rgba(36,129,173,.22),transparent 38%),
+   linear-gradient(128deg,#07172f 0%,#102b4b 52%,#142f49 100%)!important;
+ color:#f5f7fb!important;
+ padding:clamp(64px,8vw,112px) clamp(20px,6vw,88px)!important;
+}
+.ceo-story.section:before{
+ content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.18;
+ background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);
+ background-size:54px 54px;
+ mask-image:linear-gradient(90deg,black,transparent 75%);
+}
+.ceo-story .ceo-story-copy{
+ color:#e9eff7!important;
+ background:rgba(255,255,255,.055)!important;
+ border:1px solid rgba(255,255,255,.14)!important;
+ border-radius:26px!important;
+ padding:clamp(26px,4vw,48px)!important;
+ box-shadow:0 24px 65px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.08)!important;
+ backdrop-filter:blur(12px);
+ -webkit-backdrop-filter:blur(12px);
+}
+.ceo-story .ceo-story-copy h2{color:#fff!important}
+.ceo-story .ceo-story-copy h2 em{color:#ff9854!important}
+.ceo-story .ceo-story-copy p{color:rgba(239,245,252,.86)!important}
+.ceo-story .ceo-story-copy .eyebrow{color:#ffad72!important;letter-spacing:.18em}
+.ceo-story .ceo-story-copy .ceo-role{
+ color:#ffc08f!important;
+ font-weight:700!important;
+ border-left:3px solid #ff9854;
+ padding-left:14px;
+}
+.ceo-story .ceo-photo-wrap{
+ border:1px solid rgba(255,174,112,.5)!important;
+ border-radius:28px!important;
+ padding:10px!important;
+ background:linear-gradient(145deg,rgba(255,255,255,.17),rgba(255,255,255,.035))!important;
+ box-shadow:0 28px 65px rgba(0,0,0,.32),0 0 0 1px rgba(255,255,255,.05)!important;
+}
+.ceo-story .ceo-photo-wrap img{
+ border-radius:20px!important;
+}
+.ceo-story .ceo-photo-wrap span{
+ background:linear-gradient(110deg,#ff9854,#e87536)!important;
+ color:#17243a!important;
+ box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+@media(max-width:760px){
+ .ceo-story.section{padding:54px 18px!important}
+ .ceo-story .ceo-story-copy{padding:24px!important}
+}
+</style>
+
+
+<style id="ceo-biography-readable-contrast-fix">
+/* High-contrast biography card: keep the section background, make every word easy to read. */
+.ceo-story.section .ceo-story-copy,
+.ceo-story.section article.ceo-story-copy{
+ background:linear-gradient(145deg,#ffffff 0%,#f4f7fb 100%)!important;
+ color:#263449!important;
+ border:1px solid rgba(255,255,255,.72)!important;
+ box-shadow:0 24px 64px rgba(0,0,0,.25)!important;
+ opacity:1!important;
+ -webkit-backdrop-filter:none!important;
+ backdrop-filter:none!important;
+}
+.ceo-story.section .ceo-story-copy p,
+.ceo-story.section article.ceo-story-copy p{
+ color:#334155!important;
+ opacity:1!important;
+ text-shadow:none!important;
+ font-size:clamp(15px,1.05vw,17px)!important;
+ line-height:1.85!important;
+ font-weight:450!important;
+}
+.ceo-story.section .ceo-story-copy h2,
+.ceo-story.section article.ceo-story-copy h2{
+ color:#10243d!important;
+ opacity:1!important;
+ text-shadow:none!important;
+}
+.ceo-story.section .ceo-story-copy h2 em,
+.ceo-story.section article.ceo-story-copy h2 em{
+ color:#e87536!important;
+}
+.ceo-story.section .ceo-story-copy .eyebrow,
+.ceo-story.section article.ceo-story-copy .eyebrow{
+ color:#b94f1e!important;
+ opacity:1!important;
+ font-weight:800!important;
+}
+.ceo-story.section .ceo-story-copy .ceo-role,
+.ceo-story.section article.ceo-story-copy .ceo-role{
+ color:#173b5b!important;
+ border-left:4px solid #ed8748!important;
+ opacity:1!important;
+ font-weight:750!important;
+}
+@media(max-width:760px){
+ .ceo-story.section .ceo-story-copy,
+ .ceo-story.section article.ceo-story-copy{padding:24px!important}
+}
+</style>
+
+
+    <meta name="description" content="Meet Michael Appiah, founder and CEO of Mr Chael I.T Department. Learn about his technology journey, education, motivation and vision for digital solutions.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://www.mrchaelitdepartment.com/ceo.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Mr Chael I.T Department">
+    <meta property="og:title" content="Michael Appiah | Founder & CEO of Mr Chael I.T Department">
+    <meta property="og:description" content="Meet Michael Appiah, founder and CEO of Mr Chael I.T Department. Learn about his technology journey, education, motivation and vision for digital solutions.">
+    <meta property="og:url" content="https://www.mrchaelitdepartment.com/ceo.html">
+    <meta property="og:image" content="https://www.mrchaelitdepartment.com/assets/brand-wallpaper.png">
+    <meta property="og:image:alt" content="Mr Chael I.T Department — IT and Education Consultancy">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Michael Appiah | Founder & CEO of Mr Chael I.T Department">
+    <meta name="twitter:description" content="Meet Michael Appiah, founder and CEO of Mr Chael I.T Department. Learn about his technology journey, education, motivation and vision for digital solutions.">
+    <meta name="twitter:image" content="https://www.mrchaelitdepartment.com/assets/brand-wallpaper.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.mrchaelitdepartment.com/#organization","name":"Mr Chael I.T Department","url":"https://www.mrchaelitdepartment.com/","description":"IT and Education Consultancy providing digital technology and professional support services.","email":"info@mrchaelitdepartment.com","logo":{"@type":"ImageObject","url":"https://www.mrchaelitdepartment.com/assets/about/company-logo.png"}},{"@type":"WebSite","@id":"https://www.mrchaelitdepartment.com/#website","url":"https://www.mrchaelitdepartment.com/","name":"Mr Chael I.T Department","publisher":{"@id":"https://www.mrchaelitdepartment.com/#organization"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://www.mrchaelitdepartment.com/ceo.html#webpage","url":"https://www.mrchaelitdepartment.com/ceo.html","name":"Michael Appiah | Founder & CEO of Mr Chael I.T Department","description":"Meet Michael Appiah, founder and CEO of Mr Chael I.T Department. Learn about his technology journey, education, motivation and vision for digital solutions.","isPartOf":{"@id":"https://www.mrchaelitdepartment.com/#website"},"about":{"@id":"https://www.mrchaelitdepartment.com/#organization"},"inLanguage":"en"}]}</script>
+</head>
+<body>
+<div class="top-strip" aria-label="Company contact information">
+  <div class="top-strip-inner">
+    <div class="top-strip-track">
+      <div class="top-strip-content">
+        <span class="top-contact-item"><b aria-hidden="true">☎</b> <strong>Office Line:</strong> <a href="tel:+233245155675">+233 2451 55675</a></span>
+        <span class="top-contact-item"><b aria-hidden="true">✉</b> <strong>Email:</strong> <a href="mailto:info@mrchaelitdepartment.com">Info@mrchaelitdepartment.com</a></span>
+        <span class="top-contact-item"><b aria-hidden="true">✉</b> <strong>CEO Mail:</strong> <a href="mailto:ceo_mrchaelitdepartment@protonmail.com">ceo_mrchaelitdepartment@protonmail.com</a></span>
+        <span class="top-contact-item"><b aria-hidden="true">▣</b> <strong>Postal Address:</strong> P.O. Box 2680, Suame, Kumasi</span>
+        <span class="top-contact-item"><b aria-hidden="true">⌖</b> <strong>Office Physical Address:</strong> Offinso Road, Kronum Afrancho, Kumasi – Ashanti Region</span>
+      </div>
+      <div class="top-strip-content" aria-hidden="true">
+        <span class="top-contact-item"><b>☎</b> <strong>Office Line:</strong> +233 2451 55675</span>
+        <span class="top-contact-item"><b>✉</b> <strong>Email:</strong> Info@mrchaelitdepartment.com</span>
+        <span class="top-contact-item"><b>✉</b> <strong>CEO Mail:</strong> ceo_mrchaelitdepartment@protonmail.com</span>
+        <span class="top-contact-item"><b>▣</b> <strong>Postal Address:</strong> P.O. Box 2680, Suame, Kumasi</span>
+        <span class="top-contact-item"><b>⌖</b> <strong>Office Physical Address:</strong> Offinso Road, Kronum Afrancho, Kumasi – Ashanti Region</span>
+      </div>
+    </div>
+  </div>
+</div>
+<header class="site-header">
+ <a class="brand" href="index.html" aria-label="Mr Chael I.T Department home"><img src="assets/official-logo.png" alt="Mr Chael I.T Department official logo"><span class="brand-caption"><b>MR CHAEL</b><small>I.T DEPARTMENT</small></span></a>
+ <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+ <nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="projects.html">Our Work</a><a class="active" href="ceo.html">CEO</a><a href="contact.html">Contact</a><a class="nav-contact" href="https://web.whatsapp.com/send/?phone=233245155675&text=Hello+Mr+Chael+I.T+Department%2C+I+would+like+to+enquire+about+your+services.&type=phone_number&app_absent=0">Let's Talk <span>↗</span></a><span class="site-language-control">
+  <label class="sr-only" for="siteLanguageSelect">Choose website language</label>
+  <select id="siteLanguageSelect" class="site-language-select" aria-label="Choose website language">
+    <option value="en">🌐 English</option>
+    <option value="fr">🇫🇷 Français</option>
+    <option value="nl">🇳🇱 Nederlands</option>
+  </select>
+</span></nav>
+</header>
+<main>
+<section class="ceo-hero ceo-hero-video">
+ <video class="ceo-hero-background-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+  <source src="assets/ceo-hero-background.mp4" type="video/mp4">
+ </video>
+ <div class="ceo-hero-video-overlay" aria-hidden="true"></div>
+ <div class="ceo-hero-copy"><p class="eyebrow">THE FOUNDER'S JOURNEY</p><h1>Curiosity started it.<br><em>Purpose keeps it moving.</em></h1><p>Meet Michael Appiah — technology enthusiast, IT student and the founder of Mr Chael I.T Department.</p></div>
+ <div class="ceo-hero-mark"><img src="assets/official-logo.png" alt="Official Mr Chael I.T Department logo"></div>
+</section>
+<section class="ceo-story section">
+ <div class="ceo-photo-wrap"><img src="assets/ceo-portrait.png" alt="Michael Appiah, CEO and Founder of Mr Chael I.T Department"><span>CEO &amp; FOUNDER</span></div>
+ <article class="ceo-story-copy">
+  <p class="eyebrow">A LITTLE ABOUT ME</p><h2>Michael <em>Appiah</em></h2>
+  <p class="ceo-role">Chief Executive Officer &amp; Founder, Mr Chael I.T Department</p>
+  <p>My interest in technology began when I was young. I was fascinated by computers and curious about what made them work. That early curiosity gradually grew into a serious ambition to understand technology and create useful digital solutions.</p>
+  <p>A major inspiration in my journey has been my sister, who works as a software developer. Seeing her work helped me understand that software is more than lines of code: it is a way to solve problems, make work easier and create opportunities for people. Her example encouraged me to keep learning and to pursue my own path in technology.</p>
+  <p>My educational journey began at Ntonso R/C Junior High School, followed by Dormaa Senior High School. Today, I am continuing to develop my knowledge through a Bachelor of Science in Information Technology at the University of Skills Training and Entrepreneurial Development (USTED), Kumasi Campus, and an Associate Degree in Information Technology at the University of the People, USA.</p>
+  <p>As CEO and Founder of Mr Chael I.T Department, I am working towards building a technology-driven company that uses innovation, practical thinking and dependable digital solutions to make a positive difference. My ambition is not simply to build systems, but to help people, organisations and communities use technology to move forward.</p>
+ </article>
+</section>
+<section class="ceo-vision">
+ <div class="ceo-vision-inner"><p class="eyebrow">MY VISION</p><h2>Building technology<br><em>that helps humanity.</em></h2><p>I envision a future where useful technology is more accessible, where digital tools solve real challenges, and where innovation creates opportunities for individuals, businesses and communities. I want Mr Chael I.T Department to grow into a trusted technology partner whose work contributes meaningfully to that future.</p></div>
+</section>
+<section class="ceo-quote section">
+ <div class="ceo-quote-card">
+  <p class="eyebrow">A PRINCIPLE I LIVE BY</p>
+  <blockquote>“Even the most experienced programmer cannot always see where a line of code will lead. Keep learning, keep building, and never give up.”</blockquote>
+  <p class="quote-credit">— Michael Appiah</p>
+ </div>
+</section>
+<section class="ceo-contact-panel">
+ <div><p class="eyebrow">LET'S CONNECT</p><h2>Need IT help or have a project in mind?</h2><p>Contact Mr Chael I.T Department and let us discuss how we can help you move forward.</p></div>
+ <a class="btn btn-orange" href="contact.html">Contact the CEO's office <b>↗</b></a>
+</section>
+</main>
+<footer class="footer"><div class="footer-inner">
+ <div class="footer-brand"><img src="assets/official-logo.png" alt="Mr Chael I.T Department official logo"><p>Technology, creativity and professional support for individuals, businesses and organisations.</p></div>
+ <div><h4>EXPLORE</h4><a href="about.html">About the Company</a><a href="services.html">Our Services</a><a href="projects.html">Projects &amp; Portfolio</a><a href="ceo.html">Meet the CEO</a></div>
+ 
+ <div><h4>CEO ENQUIRIES</h4><a href="contact.html">Send an enquiry ↗</a></div>
+ </div><div class="footer-social"><h4>FOLLOW MR CHAEL I.T DEPARTMENT</h4><div class="social-marquee" aria-label="Social media links"><div class="footer-social-track"><a class="social-pill" href="https://www.linkedin.com/in/michael-appiah-111482369/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.44-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.78C.8 0 0 .77 0 1.72v20.56C0 23.23.8 24 1.78 24h20.44c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/></svg><span>LinkedIn</span></a><a class="social-pill" href="https://www.tiktok.com/@mrchaelitdepartment" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M12.53.02h3.36c.2 1.7 1.17 3.25 2.65 4.1a7.6 7.6 0 0 0 3.43 1.05v3.4a10.8 10.8 0 0 1-6.05-1.9v7.94a7.45 7.45 0 1 1-7.45-7.45c.43 0 .86.04 1.28.11v3.5a4.03 4.03 0 1 0 2.78 3.84V.02Z"/></svg><span>TikTok</span></a><a class="social-pill" href="http://www.youtube.com/@Mrchaelitdepartment" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.12C19.55 3.57 12 3.57 12 3.57s-7.55 0-9.4.51A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.12c1.85.51 9.4.51 9.4.51s7.55 0 9.4-.51a3 3 0 0 0 2.1-2.12A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.55 15.57V8.43L15.82 12l-6.27 3.57Z"/></svg><span>YouTube</span></a><a class="social-pill" href="https://web.whatsapp.com/send/?phone=233245155675&text=Hello+Mr+Chael+I.T+Department%2C+I+would+like+to+enquire+about+your+services.&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.08 0C5.5 0 .15 5.35.15 11.93c0 2.1.55 4.15 1.6 5.96L.05 24l6.26-1.64a11.9 11.9 0 0 0 5.76 1.47h.01c6.58 0 11.93-5.35 11.93-11.93 0-3.18-1.24-6.17-3.49-8.42ZM12.08 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.72.98.99-3.63-.24-.37a9.87 9.87 0 1 1 8.38 4.61Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.77-1.66-2.07-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.38-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.27.5 1.7.64.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.3.18-1.42-.08-.13-.28-.2-.58-.35Z"/></svg><span>WhatsApp</span></a><a class="social-pill" href="https://www.facebook.com/mrchaelitdepartment" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M13.5 24v-11h3.7l.55-4.3H13.5V5.95c0-1.25.35-2.1 2.16-2.1h2.3V.02C17.56-.02 16.2 0 14.6 0 11.25 0 8.95 2.05 8.95 5.82V8.7H5.2V13h3.75v11h4.55Z"/></svg><span>Facebook</span></a><a class="social-pill" href="https://www.linkedin.com/in/michael-appiah-111482369/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.44-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.78C.8 0 0 .77 0 1.72v20.56C0 23.23.8 24 1.78 24h20.44c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/></svg><span>LinkedIn</span></a><a class="social-pill" href="https://www.tiktok.com/@mrchaelitdepartment" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M12.53.02h3.36c.2 1.7 1.17 3.25 2.65 4.1a7.6 7.6 0 0 0 3.43 1.05v3.4a10.8 10.8 0 0 1-6.05-1.9v7.94a7.45 7.45 0 1 1-7.45-7.45c.43 0 .86.04 1.28.11v3.5a4.03 4.03 0 1 0 2.78 3.84V.02Z"/></svg><span>TikTok</span></a><a class="social-pill" href="http://www.youtube.com/@Mrchaelitdepartment" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.12C19.55 3.57 12 3.57 12 3.57s-7.55 0-9.4.51A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.12c1.85.51 9.4.51 9.4.51s7.55 0 9.4-.51a3 3 0 0 0 2.1-2.12A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.55 15.57V8.43L15.82 12l-6.27 3.57Z"/></svg><span>YouTube</span></a><a class="social-pill" href="https://web.whatsapp.com/send/?phone=233245155675&text=Hello+Mr+Chael+I.T+Department%2C+I+would+like+to+enquire+about+your+services.&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.08 0C5.5 0 .15 5.35.15 11.93c0 2.1.55 4.15 1.6 5.96L.05 24l6.26-1.64a11.9 11.9 0 0 0 5.76 1.47h.01c6.58 0 11.93-5.35 11.93-11.93 0-3.18-1.24-6.17-3.49-8.42ZM12.08 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.72.98.99-3.63-.24-.37a9.87 9.87 0 1 1 8.38 4.61Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.77-1.66-2.07-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.38-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.27.5 1.7.64.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.3.18-1.42-.08-.13-.28-.2-.58-.35Z"/></svg><span>WhatsApp</span></a><a class="social-pill" href="https://www.facebook.com/mrchaelitdepartment" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M13.5 24v-11h3.7l.55-4.3H13.5V5.95c0-1.25.35-2.1 2.16-2.1h2.3V.02C17.56-.02 16.2 0 14.6 0 11.25 0 8.95 2.05 8.95 5.82V8.7H5.2V13h3.75v11h4.55Z"/></svg><span>Facebook</span></a></div></div></div><div class="footer-bottom"><span>© <span class="year"></span> Mr Chael I.T Department. All rights reserved.</span></div>
+</footer>
+
+<!-- Mr Chael business AI assistant -->
+<button class="mc-assistant-launcher" id="mcAssistantLauncher" type="button"
+        aria-expanded="false" aria-controls="mcAssistantPanel" aria-label="Chat with Mr Chael Assistant">
+  <span class="mc-bot-avatar mc-bot-avatar-photo" aria-hidden="true">
+    <img class="mc-robot-photo" src="assets/mr-chael-ai-robot.png" alt="">
+    <img class="mc-robot-brand" src="assets/official-logo.png" alt="">
+  </span>
+  <span class="mc-assistant-launcher-copy"><strong>Ask Mr Chael</strong><small>Business assistant</small></span>
+  <span class="mc-assistant-online" aria-label="Available"></span>
+</button>
+<div class="mc-assistant-prompt">Need an urgent answer?<br><strong>Chat with our AI assistant — available 24/7.</strong></div>
+<section class="mc-assistant-panel" id="mcAssistantPanel" role="dialog" aria-modal="false"
+         aria-labelledby="mcAssistantTitle" aria-hidden="true">
+  <header class="mc-assistant-head">
+    <span class="mc-bot-avatar mc-bot-avatar-small mc-bot-avatar-photo" aria-hidden="true">
+      <img class="mc-robot-photo" src="assets/mr-chael-ai-robot.png" alt="">
+      <img class="mc-robot-brand" src="assets/official-logo.png" alt="">
+    </span>
+    <span class="mc-assistant-head-copy"><strong id="mcAssistantTitle">Mr Chael Assistant</strong><small><i></i> Here to help with our services</small></span>
+    <button type="button" id="mcClearChat" class="mc-clear-chat" aria-label="Clear all chat messages" title="Clear chat">Clear</button><button type="button" id="mcAssistantClose" aria-label="Close assistant">×</button>
+  </header>
+  <div class="mc-assistant-chat" id="mcAssistantChat" aria-live="polite">
+    <div class="mc-chat-message bot"><span class="mc-message-avatar">MC</span><div class="mc-message-bubble">Hello and welcome to <strong>Mr Chael I.T Department</strong>! I’m your virtual assistant. What service are you looking for today? You can ask me about our services, company, projects or how to contact us.</div></div>
+    <div class="mc-quick-questions">
+      <button type="button" data-question="What services do you offer?">Our services</button>
+      <button type="button" data-question="Tell me about Mr Chael.">About Mr Chael</button>
+      <button type="button" data-question="How can I contact you?">Contact details</button>
+    </div>
+  </div>
+  <div class="mc-assistant-thinking" id="mcAssistantThinking" hidden><span></span><span></span><span></span><em>Thinking…</em></div>
+  <form class="mc-assistant-form" id="mcAssistantForm">
+    <button type="button" class="mc-voice-input" id="mcVoiceInput" aria-label="Speak your question" title="Speak your question">🎙</button>
+    <input id="mcAssistantInput" type="text" maxlength="600" autocomplete="off" placeholder="Ask about our services…" aria-label="Type your question">
+    <button type="submit" class="mc-send-button" aria-label="Send message">➤</button>
+  </form>
+  
+</section>
+
+<!-- Site-wide accessibility controls -->
+<button class="a11y-launcher" id="a11yLauncher" type="button"
+        aria-expanded="false" aria-controls="a11yPanel" aria-label="Open accessibility settings">
+  <span class="a11y-launcher-icon" aria-hidden="true">♿</span>
+  <span>Accessibility</span>
+</button>
+<section class="a11y-panel" id="a11yPanel" role="dialog" aria-modal="false"
+         aria-labelledby="a11yTitle" aria-hidden="true">
+  <div class="a11y-panel-head">
+    <div class="a11y-panel-title" id="a11yTitle"><span aria-hidden="true">♿</span> Accessibility</div>
+    <button class="a11y-close" id="a11yClose" type="button" aria-label="Close accessibility settings">×</button>
+  </div>
+  <div class="a11y-group">
+    <h3>Typography</h3>
+    <div class="a11y-field">
+      <label for="a11yFont">Choose font style</label>
+      <select id="a11yFont">
+<option value="Arial, Helvetica, sans-serif">1. Arial</option>
+<option value="Verdana, Geneva, sans-serif">2. Verdana</option>
+<option value="Tahoma, Geneva, sans-serif">3. Tahoma</option>
+<option value="'Trebuchet MS', sans-serif">4. Trebuchet MS</option>
+<option value="Georgia, serif">5. Georgia</option>
+<option value="'Times New Roman', Times, serif">6. Times New Roman</option>
+<option value="'Courier New', Courier, monospace">7. Courier New</option>
+<option value="'Lucida Sans Unicode', 'Lucida Grande', sans-serif">8. Lucida Sans</option>
+<option value="'Palatino Linotype', 'Book Antiqua', Palatino, serif">9. Palatino</option>
+<option value="Garamond, serif">10. Garamond</option>
+<option value="Impact, Charcoal, sans-serif">11. Impact</option>
+<option value="'Comic Sans MS', cursive">12. Comic Sans MS</option>
+<option value="'Arial Black', Gadget, sans-serif">13. Arial Black</option>
+<option value="'Century Gothic', sans-serif">14. Century Gothic</option>
+<option value="'Franklin Gothic Medium', 'Arial Narrow', sans-serif">15. Franklin Gothic</option>
+<option value="system-ui, sans-serif">16. System UI</option>
+<option value="'Arial Rounded MT Bold', 'Trebuchet MS', sans-serif">17. Rounded</option>
+<option value="'Segoe UI', Tahoma, sans-serif">18. Segoe UI</option>
+<option value="Roboto, Arial, sans-serif">19. Roboto</option>
+<option value="'Roboto Mono', 'Courier New', monospace">20. Monospace / Typewriter</option>
+<option value="'Open Sans', sans-serif">21. Open Sans</option>
+<option value="Lato, sans-serif">22. Lato</option>
+<option value="Montserrat, sans-serif">23. Montserrat</option>
+<option value="Poppins, sans-serif">24. Poppins</option>
+<option value="Nunito, sans-serif">25. Nunito</option>
+<option value="Raleway, sans-serif">26. Raleway</option>
+<option value="Ubuntu, sans-serif">27. Ubuntu</option>
+<option value="Merriweather, serif">28. Merriweather</option>
+<option value="'Playfair Display', serif">29. Playfair Display</option>
+<option value="Lora, serif">30. Lora</option>
+<option value="Bitter, serif">31. Bitter</option>
+<option value="'Source Sans 3', sans-serif">32. Source Sans 3</option>
+<option value="'PT Sans', sans-serif">33. PT Sans</option>
+<option value="'Work Sans', sans-serif">34. Work Sans</option>
+<option value="'DM Sans', sans-serif">35. DM Sans</option>
+<option value="Oswald, sans-serif">36. Oswald</option>
+<option value="'Bebas Neue', sans-serif">37. Bebas Neue</option>
+<option value="Anton, sans-serif">38. Anton</option>
+<option value="'Dancing Script', cursive">39. Dancing Script</option>
+<option value="'Great Vibes', cursive">40. Great Vibes / Signature</option>
+<option value="Allura, cursive">41. Allura / Signature</option>
+<option value="Pacifico, cursive">42. Pacifico</option>
+<option value="Caveat, cursive">43. Caveat / Handwriting</option>
+<option value="Satisfy, cursive">44. Satisfy / Handwriting</option>
+<option value="'UnifrakturMaguntia', cursive">45. Unifraktur Maguntia / Gothic</option>
+<option value="'UnifrakturCook', cursive">46. Unifraktur Cook / Gothic Bold</option>
+<option value="Cinzel, serif">47. Cinzel / Blackletter-inspired serif</option>
+<option value="Orbitron, sans-serif">48. Orbitron / Futuristic</option>
+<option value="Bungee, sans-serif">49. Bungee / Squared display</option>
+<option value="'Bungee Shade', sans-serif">50. Bungee Shade / Decorative display</option>
+      </select>
+    </div>
+    <div class="a11y-field">
+      <label for="a11yFontSize">Choose font size (12–50 px)</label>
+      <div class="a11y-size-row">
+        <select id="a11yFontSize"></select>
+        <output class="a11y-size-value" id="a11ySizeValue" for="a11yFontSize">16 px</output>
+      </div>
+    </div>
+  </div>
+  <div class="a11y-group">
+    <h3>Text colour</h3>
+    <div class="a11y-colour-grid" id="a11yColourGrid" aria-label="Choose website text colour">
+      <button class="a11y-colour" type="button" data-colour="#e53935" aria-pressed="false"><span class="a11y-colour-swatch" style="background:#e53935"></span>Red</button>
+      <button class="a11y-colour" type="button" data-colour="#1769d2" aria-pressed="false"><span class="a11y-colour-swatch" style="background:#1769d2"></span>Blue</button>
+      <button class="a11y-colour" type="button" data-colour="#d6a900" aria-pressed="false"><span class="a11y-colour-swatch" style="background:#ffdf3d"></span>Yellow</button>
+      <button class="a11y-colour" type="button" data-colour="#168342" aria-pressed="false"><span class="a11y-colour-swatch" style="background:#168342"></span>Green</button>
+      <button class="a11y-colour" type="button" data-colour="#f5822b" aria-pressed="false"><span class="a11y-colour-swatch" style="background:#f5822b"></span>Orange</button>
+      <button class="a11y-colour" type="button" data-colour="#8138b8" aria-pressed="false"><span class="a11y-colour-swatch" style="background:#8138b8"></span>Purple</button>
+      <button class="a11y-colour" type="button" data-colour="#e84c9a" aria-pressed="false"><span class="a11y-colour-swatch" style="background:#e84c9a"></span>Pink</button>
+      <button class="a11y-colour" type="button" data-colour="#79513a" aria-pressed="false"><span class="a11y-colour-swatch" style="background:#79513a"></span>Brown</button>
+      <button class="a11y-colour" type="button" data-colour="#111111" aria-pressed="false"><span class="a11y-colour-swatch" style="background:#111111"></span>Black</button>
+      <button class="a11y-colour" type="button" data-colour="#ffffff" aria-pressed="false"><span class="a11y-colour-swatch" style="background:#ffffff"></span>White</button>
+      <button class="a11y-colour" type="button" data-colour="#777777" aria-pressed="false"><span class="a11y-colour-swatch" style="background:#999999"></span>Gray</button>
+      <button class="a11y-colour" type="button" data-colour="#b8860b" aria-pressed="false"><span class="a11y-colour-swatch" style="background:#d4af37"></span>Gold</button>
+      <button class="a11y-colour" type="button" data-colour="#8a929b" aria-pressed="false"><span class="a11y-colour-swatch" style="background:#c0c0c0"></span>Silver</button>
+      <button class="a11y-colour" type="button" data-colour="#9b8b70" aria-pressed="false"><span class="a11y-colour-swatch" style="background:#f5f5dc"></span>Beige</button>
+      <button class="a11y-colour" type="button" data-colour="#159c9c" aria-pressed="false"><span class="a11y-colour-swatch" style="background:#40e0d0"></span>Turquoise</button>
+    </div>
+  </div>
+
+  <div class="a11y-group">
+    <h3>Page display</h3>
+    <div class="a11y-toggle-row">
+      <label for="a11yHideImages">Hide images</label>
+      <input id="a11yHideImages" type="checkbox">
+    </div>
+    <div class="a11y-toggle-row">
+      <label for="a11yHighlightLinks">Highlight all links</label>
+      <input id="a11yHighlightLinks" type="checkbox">
+    </div>
+  </div>
+  <div class="a11y-group">
+    <h3>Text alignment</h3>
+    <div class="a11y-align-grid" role="group" aria-label="Choose website text alignment">
+      <button type="button" class="a11y-align" data-align="left" aria-pressed="true">Left</button>
+      <button type="button" class="a11y-align" data-align="center" aria-pressed="false">Center</button>
+      <button type="button" class="a11y-align" data-align="right" aria-pressed="false">Right</button>
+      <button type="button" class="a11y-align" data-align="justify" aria-pressed="false">Justify</button>
+    </div>
+  </div>
+  <div class="a11y-actions">
+    <button class="a11y-reset" id="a11yReset" type="button">Reset settings</button>
+    <button class="a11y-done" id="a11yDone" type="button">Apply & close</button>
+  </div>
+  <p class="a11y-note">Your choices apply across the whole website on this device. Some colour combinations may reduce contrast on certain backgrounds; use Reset settings to return to the original design.</p>
+</section>
+
+<script src="assistant-knowledge.js"></script><script src="script.js"></script>
+<div id="google_translate_element" aria-hidden="true"></div>
+<script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:"en",includedLanguages:"en,fr,nl",autoDisplay:false}, "google_translate_element");}
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body></html>

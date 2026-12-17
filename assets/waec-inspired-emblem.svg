@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="WAEC emblem inspired by the supplied logo">
+<defs><polygon id="ray" points="200,8 220,75 200,58 180,75" fill="#f4d51e" stroke="#f4d51e" stroke-width="5"/></defs>
+<rect width="400" height="400" rx="200" fill="#fff"/>
+<g transform="translate(200 200)">
+<use href="#ray" transform="rotate(0.0)"/><use href="#ray" transform="rotate(22.5)"/><use href="#ray" transform="rotate(45.0)"/><use href="#ray" transform="rotate(67.5)"/><use href="#ray" transform="rotate(90.0)"/><use href="#ray" transform="rotate(112.5)"/><use href="#ray" transform="rotate(135.0)"/><use href="#ray" transform="rotate(157.5)"/><use href="#ray" transform="rotate(180.0)"/><use href="#ray" transform="rotate(202.5)"/><use href="#ray" transform="rotate(225.0)"/><use href="#ray" transform="rotate(247.5)"/><use href="#ray" transform="rotate(270.0)"/><use href="#ray" transform="rotate(292.5)"/><use href="#ray" transform="rotate(315.0)"/><use href="#ray" transform="rotate(337.5)"/></g>
+<circle cx="200" cy="200" r="137" fill="#f4d51e"/>
+<circle cx="200" cy="200" r="124" fill="#111c69" stroke="#f8e43b" stroke-width="8"/>
+<circle cx="200" cy="200" r="94" fill="none" stroke="#f8e43b" stroke-width="4"/>
+<text x="200" y="145" fill="#f8e43b" font-family="Georgia,serif" font-size="15" font-weight="bold" text-anchor="middle" letter-spacing="1">WEST AFRICAN EXAMINATIONS</text>
+<text x="200" y="166" fill="#f8e43b" font-family="Georgia,serif" font-size="14" font-weight="bold" text-anchor="middle" letter-spacing="2">COUNCIL</text>
+<text x="200" y="235" fill="#f8e43b" font-family="Georgia,serif" font-size="74" font-weight="bold" text-anchor="middle">waec</text>
+</svg>

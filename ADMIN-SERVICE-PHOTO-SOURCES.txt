@@ -1,0 +1,19 @@
+ADMINISTRATIVE & BUSINESS SUPPORT PAGE — added in this package
+
+The 18 service cards use real photographic images loaded from the image source URLs below. Images are remotely hosted by their respective publishers and require an internet connection. The image URLs and publishers' terms/licensing should be checked before public/commercial deployment.
+
+- CV / resume desk photo: https://atsdestroyerstorage.blob.core.windows.net/blog/1776781511_copilot_20260421_102501.png?se=2028-12-30T12%3A51%3A33Z&sig=pJbY0nEWRnY9oLywRBLcuFJKY8fzIxSeQ8SC3jteeqA%3D&sp=rwdlacupiytfx&spr=https&srt=sco&ss=bfqt&st=2026-03-22T03%3A36%3A33Z&sv=2024-11-04
+- Business proposal review photo: https://cdn.sanity.io/images/5umnog3j/production/c72c5539501293fc318347d08912329c5f603fdc-1200x630.png?auto=format&fit=max&w=1600
+- Administrative professional photo: https://iftesud.fr/app/uploads/2026/03/responsable-administratif-1200x900.webp
+- Business registration documentation photo: https://khatapana.com/_next/image?q=75&url=https%3A%2F%2Fkhatapana.s3.ap-south-1.amazonaws.com%2Fmedia%2Fcompany_registration_office_nepal_business_registration_Qj7w5RK.png&w=3840
+- Cover letter / document drafting photo: https://framerusercontent.com/images/gmJU3s8fVnDsigUJle1rRejfHjI.jpg?height=800&width=1200
+- Data entry photo: https://www.elevify.com/_next/image?q=70&url=https%3A%2F%2Fproduction.elevify-cdn.com%2Fimages%2F2026-05%2F092bbd93-4521-486a-adba-94c31acd2d6d.jpg&w=3840
+- Office records organisation photo: https://www.orpikeysolutions.com/images/optimisation-des-processus-administratifs-en-entreprise.jpeg
+- Digital marketing dashboard photo: https://static.wixstatic.com/media/3a3174_6f4aa9f12b4c46428198f1dfeb88bce1~mv2.jpg/v1/fill/w_1470%2Ch_980%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/3a3174_6f4aa9f12b4c46428198f1dfeb88bce1~mv2.jpg
+- IT training classroom photo: https://library.kubg.edu.ua/images/article/2026/001_apb_270126.jpg
+- Presentation work photo: https://www.hps-training.com/assets/images/f/adobestock_408757173-ca6c22a3.png
+- Company profile brochure photo: https://fiverr-res.cloudinary.com/images/t_main1%2Cq_auto%2Cf_auto%2Cq_auto%2Cf_auto/gigs/483675413/original/3f9d6e4f74de1a2f53d93a9e2bfb3226ff7400ee/company-profile-brochure-design-annual-report-business-proposal-booklet-design.png
+- Document scanning photo: https://i0.wp.com/my-media.apjonlinecdn.com/catalog/product/w/1/w1a30a_10.jpg?ssl=1&w=1150
+- Laptop and IT accessories store photo: https://www.cyberport.de/cdam/content/service/cyberport-stores/leipzig/kw2401/kw2351_cyberport-store-leipzig-01n.jpg?wid=1230
+- Office scheduling photo: https://cassius.fr/app/uploads/2026/04/69c503afdbeddb6a9806cf3d_69c258b2aca44c3b89b0c9e7.jpeg.webp
+- Presentation meeting photo: https://cdn.prod.website-files.com/62ee76bf1cef28daf219984b/69324c80f89ff307a679fc96_confident-speaker-during-a-presentation.webp
